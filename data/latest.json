@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T12:42Z",
+ "generated_at": "2026-12-25T12:29Z",
  "prices": {
   "gold": {
-   "price": 3653.3,
+   "price": 3646.7,
    "as_of": "2026-12-24",
-   "chg_1d": 0.9589330192731227,
-   "chg_1m": 2.5660503941796087,
-   "chg_1y": -18.918261525060377,
+   "chg_1d": 0.7765393455282599,
+   "chg_1m": 2.3807532820427024,
+   "chg_1y": -19.064744810013877,
    "high_2y": 5318.39990234375,
-   "from_high_pct": -31.308286027567,
-   "ma50": 3849.9700048828126,
-   "ma200": 4280.698493652344,
+   "from_high_pct": -31.43238533896593,
+   "ma50": 3849.8380029296877,
+   "ma200": 4280.665493164062,
    "history": [
     [
      "2025-12-12",
@@ -1050,21 +1050,21 @@
     ],
     [
      "2026-12-24",
-     3653.3
+     3646.7
     ]
    ],
    "symbol": "GC=F"
   },
   "silver": {
-   "price": 42.585,
+   "price": 42.424,
    "as_of": "2026-12-24",
-   "chg_1d": 2.7109828248910173,
-   "chg_1m": 4.477430907977542,
-   "chg_1y": -39.582891798658025,
+   "chg_1d": 2.3226677727120837,
+   "chg_1m": 4.082437520525284,
+   "chg_1y": -39.81130819463101,
    "high_2y": 115.08000183105469,
-   "from_high_pct": -62.99530899644028,
-   "ma50": 47.65929985046387,
-   "ma200": 62.914229755401614,
+   "from_high_pct": -63.13521106068604,
+   "ma50": 47.656079864501955,
+   "ma200": 62.913424758911134,
    "history": [
     [
      "2025-12-12",
@@ -2104,21 +2104,21 @@
     ],
     [
      "2026-12-24",
-     42.585
+     42.424
     ]
    ],
    "symbol": "SI=F"
   },
   "copper": {
-   "price": 5.5035,
+   "price": 5.455,
    "as_of": "2026-12-24",
-   "chg_1d": 1.7094846360347082,
-   "chg_1m": 2.6293666944751326,
-   "chg_1y": 0.5021941824471687,
+   "chg_1d": 0.8131611643569014,
+   "chg_1m": 1.7249366840305091,
+   "chg_1y": -0.3834899395716018,
    "high_2y": 6.803500175476074,
-   "from_high_pct": -19.107814466160367,
-   "ma50": 5.903390007019043,
-   "ma200": 6.177807505130768,
+   "from_high_pct": -19.820683721458987,
+   "ma50": 5.90242000579834,
+   "ma200": 6.177565004825592,
    "history": [
     [
      "2025-12-12",
@@ -3158,26 +3158,22 @@
     ],
     [
      "2026-12-24",
-     5.5035
+     5.455
     ]
    ],
    "symbol": "HG=F"
   },
   "miners": {
-   "price": 77.18,
-   "as_of": "2026-12-23",
-   "chg_1d": 1.485860891614843,
-   "chg_1m": 6.016479491496685,
-   "chg_1y": -14.415613169224928,
+   "price": 77.72,
+   "as_of": "2026-12-24",
+   "chg_1d": 0.6996643086189858,
+   "chg_1m": 8.89729330215725,
+   "chg_1y": -13.902731681697967,
    "high_2y": 115.83999633789062,
-   "from_high_pct": -33.37361641479038,
-   "ma50": 80.30679962158203,
-   "ma200": 86.0221496963501,
+   "from_high_pct": -32.90745538872108,
+   "ma50": 80.19319961547852,
+   "ma200": 85.90394969940185,
    "history": [
-    [
-     "2025-12-11",
-     86.26
-    ],
     [
      "2025-12-12",
      85.66
@@ -4213,25 +4209,25 @@
     [
      "2026-12-23",
      77.18
+    ],
+    [
+     "2026-12-24",
+     77.72
     ]
    ],
    "symbol": "GDX"
   },
   "gld": {
-   "price": 331.31,
-   "as_of": "2026-12-23",
-   "chg_1d": 0.49442032244144674,
-   "chg_1m": -0.5134801247644982,
-   "chg_1y": -18.842322062968186,
+   "price": 332.44,
+   "as_of": "2026-12-24",
+   "chg_1d": 0.34107177300397584,
+   "chg_1m": 2.147792279057703,
+   "chg_1y": -19.630598910031726,
    "high_2y": 495.8999938964844,
-   "from_high_pct": -33.1901589763374,
-   "ma50": 352.5385998535156,
-   "ma200": 391.2998497009277,
+   "from_high_pct": -32.96228946701686,
+   "ma50": 351.66760009765625,
+   "ma200": 390.5808497619629,
    "history": [
-    [
-     "2025-12-11",
-     393.24
-    ],
     [
      "2025-12-12",
      395.44
@@ -5267,20 +5263,24 @@
     [
      "2026-12-23",
      331.31
+    ],
+    [
+     "2026-12-24",
+     332.44
     ]
    ],
    "symbol": "GLD"
   },
   "brent": {
-   "price": 87.89,
+   "price": 90.8,
    "as_of": "2026-12-24",
-   "chg_1d": -3.044679635711356,
-   "chg_1m": -3.8402648551779883,
-   "chg_1y": 40.89451408261089,
+   "chg_1d": 0.16547327452176575,
+   "chg_1m": -0.656453461821016,
+   "chg_1y": 45.55947659027713,
    "high_2y": 118.3499984741211,
-   "from_high_pct": -25.737219668095868,
-   "ma50": 97.27679992675782,
-   "ma200": 96.28769985198974,
+   "from_high_pct": -23.278407923585632,
+   "ma50": 97.335,
+   "ma200": 96.30224987030029,
    "history": [
     [
      "2025-12-12",
@@ -6320,7 +6320,7 @@
     ],
     [
      "2026-12-24",
-     87.89
+     90.8
     ]
    ],
    "symbol": "BZ=F"
@@ -6329,12 +6329,8 @@
  "macro": {
   "DFEDTARU": {
    "value": 4.25,
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "history": [
-    [
-     "2025-11-19",
-     4.0
-    ],
     [
      "2025-11-20",
      4.0
@@ -7929,6 +7925,10 @@
     ],
     [
      "2026-12-23",
+     4.25
+    ],
+    [
+     "2026-12-24",
      4.25
     ]
    ]
@@ -12753,12 +12753,8 @@
   },
   "T10YIE": {
    "value": 2.17,
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "history": [
-    [
-     "2025-05-19",
-     2.36
-    ],
     [
      "2025-05-20",
      2.35
@@ -14354,6 +14350,10 @@
     [
      "2026-12-23",
      2.17
+    ],
+    [
+     "2026-12-24",
+     2.17
     ]
    ]
   }
@@ -15273,7 +15273,7 @@
    "name": "Fed interest rate",
    "score": -50,
    "reading": "Target rate upper bound 4.25%, 0.25 pts in 3 months",
-   "as_of": "2026-12-23",
+   "as_of": "2026-12-24",
    "source": "FRED (DFEDTARU)",
    "url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "learning": "Rate hikes make cash and bonds pay more, which raises the cost of holding metals that pay no interest.",
@@ -15343,9 +15343,9 @@
    "id": "inflation",
    "group": "Macro",
    "name": "Inflation expectations",
-   "score": 8,
-   "reading": "10Y breakeven 2.17%, 4 bp in a month",
-   "as_of": "2026-12-23",
+   "score": 10,
+   "reading": "10Y breakeven 2.17%, 5 bp in a month",
+   "as_of": "2026-12-24",
    "source": "FRED (T10YIE)",
    "url": "https://fred.stlouisfed.org/series/T10YIE",
    "learning": "When markets expect more inflation, gold is bought as a store of value.",
@@ -15361,8 +15361,8 @@
    "id": "oil",
    "group": "Macro",
    "name": "Oil (Brent)",
-   "score": -6,
-   "reading": "$87.89, -3.8% in a month",
+   "score": -1,
+   "reading": "$90.80, -0.7% in a month",
    "as_of": "2026-12-24",
    "source": "Yahoo Finance (BZ=F)",
    "url": "https://finance.yahoo.com/quote/BZ=F",
@@ -15380,7 +15380,7 @@
    "group": "Flows",
    "name": "Central bank buying",
    "score": 46,
-   "reading": "September 2026: net +63 t (World Gold Council). 4 central bank headlines in 14 days",
+   "reading": "September 2026: net +63 t (World Gold Council). 6 central bank headlines in 14 days",
    "as_of": "2026-10-15",
    "source": "WGC (entered by hand) + news",
    "url": "https://www.gold.org/goldhub/data/gold-reserves-by-country",
@@ -15397,9 +15397,9 @@
    "id": "etf",
    "group": "Flows",
    "name": "ETF flows (news)",
-   "score": 0,
-   "reading": "2 ETF headlines in 14 days",
-   "as_of": "2026-12-24",
+   "score": 17,
+   "reading": "4 ETF headlines in 14 days",
+   "as_of": "2026-12-25",
    "source": "News headlines",
    "url": "https://www.gold.org/goldhub/data/gold-etfs-holdings-and-flows",
    "learning": "Gold ETFs show what Western investors are doing. Big inflows push prices up quickly; outflows do the opposite.",
@@ -15469,9 +15469,9 @@
    "id": "geopolitics",
    "group": "Sentiment",
    "name": "Geopolitics (news)",
-   "score": 12,
-   "reading": "1 gold headlines about conflict, sanctions or elections in 7 days",
-   "as_of": "2026-12-24",
+   "score": 24,
+   "reading": "2 gold headlines about conflict, sanctions or elections in 7 days",
+   "as_of": "2026-12-25",
    "source": "News headlines",
    "url": "https://news.google.com",
    "learning": "Wars, sanctions and political shocks send money into gold as a safe haven.",
@@ -15487,9 +15487,9 @@
    "id": "bank_research",
    "group": "Sentiment",
    "name": "Bank forecasts (news)",
-   "score": 16,
-   "reading": "38 headlines on bank price targets in 3 weeks",
-   "as_of": "2026-12-24",
+   "score": 60,
+   "reading": "30 headlines on bank price targets in 3 weeks",
+   "as_of": "2026-12-25",
    "source": "News headlines",
    "url": "https://news.google.com",
    "learning": "JPMorgan, Goldman, Deutsche Bank and others publish best, base and worst cases. Watch the direction of their revisions more than the numbers.",
@@ -15506,7 +15506,7 @@
    "group": "Sentiment",
    "name": "Gold price trend",
    "score": -45,
-   "reading": "2.6% in a month; below 50-day average, below 200-day",
+   "reading": "2.4% in a month; below 50-day average, below 200-day",
    "as_of": "2026-12-24",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com",
@@ -15523,8 +15523,8 @@
    "id": "trend_silver",
    "group": "Sentiment",
    "name": "Silver price trend",
-   "score": -41,
-   "reading": "4.5% in a month; below 50-day average, below 200-day",
+   "score": -42,
+   "reading": "4.1% in a month; below 50-day average, below 200-day",
    "as_of": "2026-12-24",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com",
@@ -15541,8 +15541,8 @@
    "id": "trend_copper",
    "group": "Sentiment",
    "name": "Copper price trend",
-   "score": -45,
-   "reading": "2.6% in a month; below 50-day average, below 200-day",
+   "score": -47,
+   "reading": "1.7% in a month; below 50-day average, below 200-day",
    "as_of": "2026-12-24",
    "source": "Yahoo Finance",
    "url": "https://finance.yahoo.com",
@@ -15559,9 +15559,9 @@
    "id": "miners",
    "group": "Sentiment",
    "name": "Miners vs gold",
-   "score": 26,
-   "reading": "GDX 6.0% vs gold -0.5% in a month",
-   "as_of": "2026-12-23",
+   "score": 27,
+   "reading": "GDX 8.9% vs gold 2.1% in a month",
+   "as_of": "2026-12-24",
    "source": "Yahoo Finance (GDX, GLD)",
    "url": "https://finance.yahoo.com/quote/GDX",
    "learning": "Mining shares often move before the metal. Miners beating gold is an early bullish sign; lagging is a warning.",
@@ -15577,8 +15577,8 @@
    "id": "gs_ratio",
    "group": "Sentiment",
    "name": "Gold/silver ratio",
-   "score": 47,
-   "reading": "85.8 ounces of silver per ounce of gold (long-run average about 65–70)",
+   "score": 48,
+   "reading": "86.0 ounces of silver per ounce of gold (long-run average about 65–70)",
    "as_of": "2026-12-24",
    "source": "Calculated from prices",
    "url": "https://finance.yahoo.com",
@@ -15595,9 +15595,9 @@
    "id": "news_gold",
    "group": "Sentiment",
    "name": "Gold news tone",
-   "score": 23,
-   "reading": "117 gold headlines in 7 days",
-   "as_of": "2026-12-24",
+   "score": 64,
+   "reading": "107 gold headlines in 7 days",
+   "as_of": "2026-12-25",
    "source": "News headlines",
    "url": "https://news.google.com",
    "learning": "The overall tone of the news. Useful as a mood gauge, but extreme optimism often comes near tops.",
@@ -15613,9 +15613,9 @@
    "id": "news_silver",
    "group": "Sentiment",
    "name": "Silver news tone",
-   "score": -18,
-   "reading": "38 silver headlines in 7 days",
-   "as_of": "2026-12-24",
+   "score": 73,
+   "reading": "34 silver headlines in 7 days",
+   "as_of": "2026-12-25",
    "source": "News headlines",
    "url": "https://news.google.com",
    "learning": "The overall tone of the news. Useful as a mood gauge, but extreme optimism often comes near tops.",
@@ -15631,9 +15631,9 @@
    "id": "news_copper",
    "group": "Sentiment",
    "name": "Copper news tone",
-   "score": 67,
-   "reading": "21 copper headlines in 7 days",
-   "as_of": "2026-12-24",
+   "score": 20,
+   "reading": "32 copper headlines in 7 days",
+   "as_of": "2026-12-25",
    "source": "News headlines",
    "url": "https://news.google.com",
    "learning": "The overall tone of the news. Useful as a mood gauge, but extreme optimism often comes near tops.",
@@ -15650,69 +15650,918 @@
   {
    "asset": "gold",
    "label": "Gold",
+   "score": -3,
+   "buy": 0,
+   "hold": 97,
+   "sell": 3,
+   "verdict": "Hold",
+   "groups": {
+    "Macro": -32,
+    "Flows": 29,
+    "Sentiment": 17
+   }
+  },
+  {
+   "asset": "silver",
+   "label": "Silver",
+   "score": -7,
+   "buy": 0,
+   "hold": 93,
+   "sell": 7,
+   "verdict": "Hold",
+   "groups": {
+    "Macro": -34,
+    "Flows": 38,
+    "Sentiment": 11
+   }
+  },
+  {
+   "asset": "copper",
+   "label": "Copper",
+   "score": -28,
+   "buy": 0,
+   "hold": 72,
+   "sell": 28,
+   "verdict": "Reduce",
+   "groups": {
+    "Macro": -38,
+    "Flows": 25,
+    "Sentiment": -25
+   }
+  },
+  {
+   "asset": "miners",
+   "label": "Gold miners",
    "score": -9,
    "buy": 0,
    "hold": 91,
    "sell": 9,
    "verdict": "Hold",
    "groups": {
-    "Macro": -32,
-    "Flows": 24,
-    "Sentiment": 0
-   }
-  },
-  {
-   "asset": "silver",
-   "label": "Silver",
-   "score": -14,
-   "buy": 0,
-   "hold": 86,
-   "sell": 14,
-   "verdict": "Lean reduce",
-   "groups": {
     "Macro": -35,
-    "Flows": 32,
-    "Sentiment": -8
-   }
-  },
-  {
-   "asset": "copper",
-   "label": "Copper",
-   "score": -23,
-   "buy": 0,
-   "hold": 77,
-   "sell": 23,
-   "verdict": "Lean reduce",
-   "groups": {
-    "Macro": -38,
-    "Flows": 25,
-    "Sentiment": -9
-   }
-  },
-  {
-   "asset": "miners",
-   "label": "Gold miners",
-   "score": -13,
-   "buy": 0,
-   "hold": 87,
-   "sell": 13,
-   "verdict": "Lean reduce",
-   "groups": {
-    "Macro": -35,
-    "Flows": 26,
-    "Sentiment": 0
+    "Flows": 31,
+    "Sentiment": 13
    }
   }
  ],
  "takeaways": [
-  "Biggest support for gold: Central bank buying (September 2026: net +63 t (World Gold Council). 4 central bank headlines in 14 days).",
+  "Biggest support for gold: Central bank buying (September 2026: net +63 t (World Gold Council). 6 central bank headlines in 14 days).",
   "Biggest headwind for gold: Fed interest rate (Target rate upper bound 4.25%, 0.25 pts in 3 months).",
-  "Gold: Hold (score -9).",
-  "Silver: Lean reduce (score -14).",
-  "Copper: Lean reduce (score -23).",
-  "Gold miners: Lean reduce (score -13)."
+  "Gold: Hold (score -3).",
+  "Silver: Hold (score -7).",
+  "Copper: Reduce (score -28).",
+  "Gold miners: Hold (score -9)."
  ],
  "news": [
+  {
+   "title": "Gold ETFs Flip Back to Inflows Even as Central Banks Tighten",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1ZiWEhYTURkUFhncEk0di15N1FFVE1DTm5YRE4zTndGV2t5VXFaR2NfSDZnZ0xyRGVHSHlyT0hGektHLTFPSzRYNDhhOHVFZHZSdmdQY2kyVXlKb010UzltRHNMUzJRTkhvN0tMcXZicjZlaWJxZkhwV3VVRUpZWEtNejQ4RlNmVi1lbUM5aC0xM1NkWWdLQ0ItTTNFUnVKcUJFeGo3QXNNeWItczlnZGw4X0NkdUpUckZaRHN5ZW1xWWlPUVdQeU8zM0w?oc=5",
+   "source": "AD HOC NEWS",
+   "published": "2026-12-25T11:30Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "central banks",
+    "ETFs"
+   ],
+   "tone": "bullish",
+   "cb_action": null,
+   "cb_country": null
+  },
+  {
+   "title": "Silver Falls 63% From Record Despite a Sixth Straight Supply Deficit",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQTlNQ2NlV0RFWnRSYTh5TXVRWlgtRnhaWHBVX1RhbzFuei0wVGMwTkFaWi1TRjcyR1hKNWFtUTlyY2hZeE5MRThHbVp6WHVkM3BISDQ2d1lRZUpfWGRuXzc0QW9hTGZ0dFM1SzVoZ1V0dFYxRVJHTDY2OFI3OHRWMFJKdGVMcEkzb1puYjVKS1U?oc=5",
+   "source": "Crux Investor",
+   "published": "2026-12-25T09:55Z",
+   "metals": [
+    "silver"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Copper faces $332B mining investment gap as prices retreat from record highs",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFZFQjE0ZlI3S3BJUURYOWZLZXNLUDcwX1Nxam95MlY0dlhlY3BBQmpMTzIxVHR4R2UxZzlNVS1tcWNrd3c3X3dNN0dtWFNDUXhfcnZqUzl6MVVNT24yVXZrSlhfNlNvSmprQnZuem5kSDNNeExMZG9QTlN4YjlFcVB5dW5ZOWFRNWpOWG1na29hRER3ZV9SbHhOSTVxdVMySERKRGxBb0xVUEUzWC1GSERETnI0ZW8?oc=5",
+   "source": "Anadolu Ajansı",
+   "published": "2026-12-25T08:29Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR29qWFVoTFJ1WUVLN0NHNVZreFBXYXBZZzNVcEdJZWNTbzg0RGE2SE43bXVocnNyRUd5Z29mN1VEaUcxdFdpLTUtMHRvdERzUnRYMlg3bXhyRU9EYzNuRXlTc3IxQ1Z1QV9mN3BhckpLMkZiLTVDTHJpbkZsblE2TmpYVjRfY252cGpxdWczRURmTm0tZlFIeFpwcWNTcDBSajMyNFFxV3lZMGwtc2lONnYyUWcxcXhVd1JRa01neHFDWUwxQ2xsUEVCWjdxLVFKNmlaaVlDX2tQRkNYWEEydlhBYWU0Yl9qdXZlVS11eHFHakxqd1hsR3RhRWxveDNuRG14TUV2U1NjZ1lGNlHSAZMCQVVfeXFMUEhweDVzckdNY1ROcFhPUi1mcU9vZS1XajJLZkNVODNLMTQ3Ujh4M3JaYkVOM1pha29JMnQ1Z1l3NEJaQ2xGaVdjTnZVZFJtXzl1eE5ZYVZZNmhpV0xmRlhaNWJRV1J1QnBlYXBMenpjUGRldmszSkoxdEZ5RS1tXzZGUUJfZmRodVNCbkZIVWFmVkZLUDQ4Q3ZwSDhzSlNwaXhLY2QzbUhldVlYSjhzMklPSEFJWjRHczNiT2RvYjlHSnRtUnpwZWhsemtCZU5naW1Qa3JRbk8tWGlaWno4N0gxd0hJMVJ4bnBkNHVuTDllX3ZXbGoyR2J2TE1vVDYzcEo5cDVOR1VGYzBSLUtRZ0c5Vms?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-25T08:19Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [
+    "Fed and rates",
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Silver and gold prices in India under pressure as markets brace for more Fed rate hikes",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOGpHRzhVS05QRnBaeGl2cGhYRVE4UVd6dk5mTFQwNnc2SlN0N3dNUC1MZGFZemIzMmlGejJiRHlDZV92YXBSMU5LYzRLMWZTTm9uTmdwYW1kMmlxN2lib0NPdUlmT20xMlZZbVdnVjE3T1JqTDNyMkduRWVvTXR5X0VXWXZWWUZLY2tEY2FuaEZYYWUzZlZ1NFdVRFpKTng2eHhKSzg5cmZBVXBRMzZVSmgtZl9FWlE4TlBJZ1dldUZhUkI1VGNDcmh4Qk1Zc3E1SjF5bDZpWGE2azZORmVz0gHmAUFVX3lxTFBSdnZwWkhlaWdXZXJoelRsQWk1eFJydk1HTDlTWG5vbFBZYUI5Y2E3Rng2eEFNenUtaTBGaTVYamx6cE1Cd2JnS1JNZnRMcmNvRFhYUVgwSXlrTW4ydktVMjA4MVd6aERYVWZpUTFRZjFRVUJYREFHWTlVUUNQUFpGWHhpeEt6WlhGc2FCbVBHUW1KdnZNc3NuTzN1TnAwYVhFaXN1MW4yRU1KZGg5UTBra1FVcm1ETllVeXJ4TTNidjRFVUFTUWZIOWZnSnhia3hjQXZld0JQN29EcTJUWU9mLVpRR2NB?oc=5",
+   "source": "The Financial Express",
+   "published": "2026-12-25T07:54Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [
+    "Fed and rates",
+    "demand"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Major banks are anticipating another surge in gold prices.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUDZjcFI0ejdxZU1TUUdmSDQ4Nks4WkhzV2ctUndGR3ZEd0JtLVhlR0pocTdSNHlRc0xxREg4VEQ4dWhiTFBCRTNmcWo1T0dreU4yTUNiOTJvVHVYZXdCWGo2YWgzck5oUWQ2dzB5b1FneDNZSlNPNHc0UGlVZkNraXhPdHMteUpuelgtY1JB?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-25T07:10Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "bullish"
+  },
+  {
+   "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWh2T2xlZEU3ckkzbm9nSXVYb0V2TWd6OHdSTFNCeW5ZSTRlM3ZsZWp4NmRSdWdyRXlPeGdFZnBGVTAwTkM3NkNTckd3TkdfZGVFeUlSdjUxS1d5SHBsRGRxZUJKaWxzUklWR1V2YUx1YVJsZFg1S1JCU0J0WjdtUHh5QnZmdUR4TnRjSGlBZGNtOHA4Z0d0M3NIM2Y?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-25T07:09Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold's 35% plunge: safe-haven betrayal or a breather?",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xcXJDbTg5YWZfTjVPbS1sMmNoQnZBZ1FVeC1ONnhIV04wR1NFcmVObFFMRjhieFpNMEtWTW1tYU1WcnZPUWtkaHJmZ2NsRUNTcWd3OFFJWQ?oc=5",
+   "source": "헤럴드경제",
+   "published": "2026-12-25T07:00Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Lahontan Gold Corp. (LG.V) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwOXpQaXowM2NQdVAtT0trQ2VZa3NYUHpaS3psQXd4bUprYTl0MlZLcTRyVEYwLWdtaEtaOWRVSm1LWnNrbElqekRIQlNfaWRJb1E?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-25T06:17Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5",
+   "source": "CoinCodex",
+   "published": "2026-12-25T05:25Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazY4Y05yNUM1b2xEanZfcTBKYnlFdzNLMkdWandRM3lDR2ZuM0hfcW1QS2ZkVl9RckhZTVh1LXB6ams4aEhzN251cmVvR1ltNU9rVlRwNm1pMDdaTnRVcS1OcF8tUDhRS0dRTnQ3cXloSm1KZHo1cmFocmp3OUgycUozdFFrb0lkQ0xMaVNJQmdmUnM5NzlkWjNJcVRyNkg4?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-25T05:11Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Copper Prices Fall to One-Year Low, but Miners Keep Spending: Global Copper Gap Requires $332 Billion in Investment by 2050",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCMHNOckVrV0xfaWpON3FnVXhseTJfRDNHRVNPT0FsenQtZkVtNGYwcjFaZUpuQkNkRzllTFdCYkh0cGJ6TEhGSnpVaXVuMUpPdG52UjZ2MkQtNlQwM0NMRjYtM1dpR01iQ0F4bjR6MzVNMm1VM3c?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-25T04:25Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "bearish"
+  },
+  {
+   "title": "Copper Prices See Sharp Monthly Correction While Physical Supply Remains Tight",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORXUzemFHRlJHWHVBTGx4Um5HajhVbkgtaTM1ZWxRd204VFZXVUJvR19uUHQ0cnljUWlMVTR6S0dTNmt3b2Z5ZXpFeXFFOFRwbGZYNUdJY2k2NEJQWXl5bGp0aWJJNVZoVzlCUWZUcVlwczBhUnM0UlRDLUJ5NlpsaHJyeUVzMTFaM2dNX2Z4U0dubmx6QXRRRlBwSXpEaEF2TkMwbUdOeEpoa0NXeTA4dw?oc=5",
+   "source": "NAI500",
+   "published": "2026-12-25T04:07Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Silver (XAG) Forecast: Silver Rises for Second Day Despite Fed Hike Outlook",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcC1sV0V5M0hOTHE1NldIVHN1YVVsVDZMemczQ21Pc3p1bzN6VWNJZ1g4elJKQ3ZUemxkMDgtZU9weS1KQzFaa3p3R2JmSXJ3aFYwX3VMUDN4TkVCMk9xRVZfRW5LVmkzc20ycG1Id3p0QmRIUlVOMGRwdmFJZ2ZQQlNFRFNoYUVfSmJ0NzVaZHJBSk5qX0l3NVdwMUtmaVRlQjg4cnd6TEN1R2pfa1diMG9oOEk4WGRVS2R0UUxld1o?oc=5",
+   "source": "FXEmpire",
+   "published": "2026-12-25T04:02Z",
+   "metals": [
+    "silver"
+   ],
+   "topics": [
+    "Fed and rates",
+    "bank research"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 25, 2026",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1NsenRnbEd4TW5SVUVlUmM1YVU2VW01clk4NzVaXy1yNC1ZR2xtejV4bmlLSFBVLVEzcTEtMzdLSzU2cUJ0OTRORkJsR210dU8yMnFjNzMyQ2xhaTVqWTlCYzNuTldsekM0cnhDNXNLeFk5aU9HYXQ3WDRRSm13MzdlTTdDRHpjaldkbUxtY3ZGWFpLOE1sN2lsZk8?oc=5",
+   "source": "Mitrade",
+   "published": "2026-12-25T03:49Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "The Technicals: Support Broke, Has Gold Found a Floor Yet?",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ3I1QXdPdF95VDB1X0xlNjVOdWZ0WVF4UVV6UHlXclFQSEJqSEc1NWJtb0psMHZaYUhKbHp1TkItVzRINlMtejlmblpWUnBLdzByd3NRbFZrRF91dGNieUdKdXBkR0h6QlQtSUVfcHJ2SDEzZ1dMWnh4UDVZWWY1TFBpeUxmVVdWT2pLY3VtSkcxLXN6T2tUd1hoYXlhbEd5U2c?oc=5",
+   "source": "SchiffGold.com",
+   "published": "2026-12-25T03:23Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold, silver prices today 25 December, Friday: 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Kolkata on Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMjl6cF9JdTQ1c1ltT0kyOVNMUTJHanNYTVJwQVc0OWwzckhISVJ6MWZxZXBlcHlFcVFKLXllQ0hsc2NFYUM1QTk4MjhtX3FFdUMwTGhZOTFOaGlnaGE2cm1haFJPWWdzSk81QkZhUW9qNFFNbzNJYWlvM0U4bXRvX2JVMEFoWm5leFZrZ3pwV0szT084bC12NkU3MkJzYjN4aEVXYjZrOUM1QXNjcDZseGl6WlJTc2o5TXRZOEJWbmJaVm80aHRPVlZ3emZiV010YVNQRm1YZVBraWFXTlpyV1gxYXltVTNHamxMeUhUdXVWSUZMX1ZHMmthUlhORnlqZDdQa2E3MEFYQdIBjwJBVV95cUxPR19STERBU3pGbm52STB4Z0dJSDY2YUYwZFNrUXdSX2RYdU53LWppVEdvSFdybXd4MnJmaGU5SG5Ydmw3RFVDdjVUXzhZclVBLTFjVHhtRF9LNDdwTEVWUmJLdVBkQ0pWZFVTN1JNVmhMRGdnYXVVS2h1dzEwMWhLZFljaGY0NEVuXzZ1b0dwTHNha3hWclc5U290WWJkZE5JZVJaZlZtQzk2LU9jTS1oWUF1UzRJMFctZzJnbEtHUHFSOGlNY2p0Y2NEd092anA1YUo4eVhCbTlwUEszYmtYZXlabURPNUFoNHZqczcxdGdvODE3SnUtVWpqLXAtbXRORTdkMjRJc2o1MVRZLWE4?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-25T02:54Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB3WWJDZmtCVHVrM1hscjAzRDRQYlotMkhOdUlIZ3c4MGtNdTJCZzljZzZzbmdsUEgyNUJkamd1YlRmdlpzRVJFMzlRaUZ0bFpRYWtYTmhzV25GaHh0WlRiTmpOQm9NcV83QUdtREpPX1VTQdIBd0FVX3lxTE1RZDQ2N2Z4TllNRUQwa0dQZUswUmx3MjJOSjctQzZrUWRMT2wxelYtRkNxbEdvOHJPNUFscTBubmt3QTE1NUJoLVg3T3lZSFoxdzdqX1JRZlM0ZXNfcEFSRXZ1dXVoSkJ6ZmFJQmFvdFJHc2g4OWhv?oc=5",
+   "source": "CNBC",
+   "published": "2026-12-25T02:26Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "bearish"
+  },
+  {
+   "title": "LME Copper Day-24 Mar '27 Futures Price History",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VUVNZQTJwcE1BeHI3bll1M1E0U3JYb09IclFoSVl6Qzg1b05SNXFZS1E1dUlQYzdWRHppd0xFWEJEUnMzUEk3YmhDTlVWMlI5T0tUb0JJTG5KeVFOR1FiY09Gbl83dmtXSnlURmxVa1lWaWNJZXFudGdMcjBxNnc?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-25T02:14Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Copper price increases suppressed downstream procurement, and operating rates of brass billet producers pulled back slightly [SMM Brass Billet Market Weekly Review]",
+   "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQa2J5dmNCdkNYalc4S0U4REt1UlJTNUY4bE9MQW9YVzlEVXNZWHE2NExUZ3RPdVN3THh3LUFydlZjNUVOQmdoZ3NVVTFOMVR5ZHgzME5YZFB5N3RYOHJ5azgwOHo0eWFwUE5uNXYtamJlaXJ0aFppS0Z4RVNvM09FWkxnYzF0a3JyRjBUbjloaHRYbWY5YlctUE9DZ0dqYm1LOG1IQ3ZPb0tQaWExS3NvVUN5czB4TWRqSXN4Z05yV1AyOGdsdUhFWnI3dzZ2T2o3M2ppeWQ2WlJ3NVo1dEc5aTFVNzAwNkV6Mm1PbHRGX0lLWG1IYU1mMlZGUm9NTXlLdzM3dG56NlE0M0huOG9BVFE1d1A4UjQtVEVkNXNFajFQelpzVHNYRkpEWC02QWJXdlptS0ZGWms4VHAyanA3bHhQZlFwelZRdnBDQ2FaRXZFUHB6dGFj?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-25T02:10Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Rates Today: Coin Vs Gold Bar Vs Jewellery Prices In Bengaluru, Chennai, Mumbai, Pune, Delhi, Hyderabad And Kochi",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTHpqVGtqVDZ3TDAxVUdFcHo4N2NHTGhmejFTYjY2VGs0QVlRU0hpNGcya1dHa29aWjZVN2JEdy1qTmtIOW4taWEtMjBzdWZlTTVKcU9rVmxBNmppUVg0dVg5ZUVqRkhEdkY4NXNNMzRIaG1TMk9EblRvckUyQU5JbklQeUR2M05NNXUxNlZ2UXpxelNuclVJ0gGfAUFVX3lxTE1nLTlsNFlBdXZ3eTBnWnZFQ2FGWVE4RjVpTGh6WXhvV2xFWU5sLV94Sy0yS3h3U1pxZEtSQTBHSk5WcFhUbEdPS3luWXlpSEtGcDRsZ3BJSlJKM3pHOXJ5SWg0N1VucmlyRnVBQ0FaRHpsM2xUZWtjXzloQjc0UHlfcXJHS1JiNno5ZTRxVWpxbTFuaExKYjNtbnBJbkt4SQ?oc=5",
+   "source": "NDTV Profit",
+   "published": "2026-12-25T01:13Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "demand"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold's 2026 Rollercoaster: Why Historic Swings, Central Banks and Policy Shifts Redefine the Metal",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZ3Ryd0lCZHp1UXFHUTljMHY5TGY3Q2xhVl9HcVlUWV85WlpwTjk2T3loWmZlT0NPVkpZYnR2V2k4VXdYa3VRZ2RfVnVHTUZvd2lrWnMxU1M3MEFzQXV6Y25IZTdwcG1Pa0ZyRUZPNjZ6SnRVWHc?oc=5",
+   "source": "Nation Thailand",
+   "published": "2026-12-25T00:55Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "central banks"
+   ],
+   "tone": "neutral",
+   "cb_action": null,
+   "cb_country": null
+  },
+  {
+   "title": "Weaker US dollar and low inventory support copper prices to consolidate on a strong note [SMM Copper Morning Comment]",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRTI5bEVhT1ZuV3BWX3VFS0hjRW0wcUJRQjZzUEJmZ3U4WmRHQnJ4WnEtV0JvVmt5aFAyTFJESlBVMGswYzhjVFl3d0dIYUFUTWhiaHZVRVAxQTB2VXBvTjJWOUIyODJUdFVkUFppMEstQ1I1UXR1bGZmcVRjQWN2MG02ajRlTDdmS2FHQjViNHg4cDJrVFdGWjRxNXAwWWltZVF6VC0zNF9uc3BDdV8wcEpDQTcwQm5mT0gyZHRsVHZsQVVwRUpieDh2RTczdGpFaU5MNXJ2dTNnN2F3QmZ0NlVVd1dva3VzaUtTa1d3R1JheUtmX3k4bmxEZlVYN3pfRm9Tbm5ib3VyVEJVQjRJRTB2enFUX0ZBOWc?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-25T00:53Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "bearish"
+  },
+  {
+   "title": "Gold climbs 0.5% but heads for third consecutive weekly loss",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11c1MyWFgzYy1BS1VMVHRvWF9tS25FdmVsMks4UmgtOGJMY0dUajdsYms3QUZ2RW1uY1hOdnZzcUZXYkZYVldQbTNHZkxBb1g1U2VmUEVuWUIySmNYVm5OUFRra01pZFowaE9scHY5czhoS1hleFE?oc=5",
+   "source": "Nation Thailand",
+   "published": "2026-12-25T00:45Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Newmont Stock And 2 Gold Miners For Investors Watching Central Bank Gold Buying",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUJwYzk5UnUyLWNpbmN1elV0dGNOU0Y1dmp5WTc2U1U2TzYwZFdHTnZzcmpUVVRnZkY3SW1CYThyeGxqUm92a0JCc2FJQXl2ZTItaS1kUW1CNDBnamVBSmFwS0NjWUVwM3poLXdjeFJMQUN1NWV0UlktaGJ0SjZ1bmpoVVFuMWJQT0JWVXM0enBqeXEwX3d3TDVnbVY2QWpiSVJqQmN6Q2RqdDI0dkkxOUpFckcyc1h3S0ExMC12azEwUdIBxwFBVV95cUxPSzVIUUZkdHhjLUZEVjJvbWZBYjJLMlp3Tm1NbEc0OU41Nmx4YTZsSEc2TkFMSzNZQU16X3NJLU1FYWFJWTRrWFBWVGdFMjRhOUdHaVMzbWRpSDlxVG5jcHloSm9fcFQwT2VOa3pvdngzSFdDLTVDRjllbEhSNkhTR01GdHNRYkxfdTMxU3NHYm4yQ2pudjRMRVRfT1N2MnIzdE92TTBiYVVQdllfRUU5aU9QY0lEUkVhd2I1Qi1zbDJYeGtZTDVz?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-24T23:14Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "central banks",
+    "mining"
+   ],
+   "tone": "bullish",
+   "cb_action": "buying",
+   "cb_country": null
+  },
+  {
+   "title": "Gold fluctuates as traders weigh Fed rate outlook",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2NQQXBac0FUWHA2YndMdnhJX3dMZ2dNOHNFcEhmNEUxcGJkN3F1NUF0SGFpRk1PZXBpNnhGcmhhRnJZWUNMcWctSlBRbHNER0YyMWpmdVp4QjF1RXBPUzRsZmxtdk1VUXk0VEtLeGc1N1c1SVBWSFlQM2FudVM5WHFVcGZteGxsUE5fczQyblFLVjJ4Y0VhaFBMV2JUbVhEZlE5cnY3LXkzcTZ3c1Uw?oc=5",
+   "source": "The Star",
+   "published": "2026-12-24T23:04Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates",
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Allied Gold Corporation (AAUC.TO) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUUpuTkxzZ3BraGk0clh0MERsTURyWUswRFVHa3VyT1Y0N0REa003UEE3a2ZySzJUWHpkbmZjWHkyX2ZJU1V0aXdXLW5VV3JrdmZVeVhB?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-24T22:32Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Goldman Sachs Gold Outlook 2027: It's 2022 All Over Again",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbHItdGJVXzl3RmlJNmZtY0M1ck5CWGdHWFRFakRDQUFkZVhfdXlxNkl4REg3Ql9UMm5yeThnRlFLS1RLSE4ybnBRMHJ3MVhJQU5CdmRQQlluYldJMEQ3VlFvY01xSi1XdE5aNHZiUmhSYzBmcUpfVjlpTnBfdmZzQ3puY09Idw?oc=5",
+   "source": "The Dark Side Of The Boom",
+   "published": "2026-12-24T21:31Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Price Today on December 24, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-24T21:05Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMWF5T002emxFRnJ4dlNTT3haVXB5Z3BuQk5LLUVkbFBpYnhET1JsWExKeTdkN3M4LUhPd0xkb2JKX0ZhSEZQTlNQQm9uc1RmRFZ3Mnh1T01yM1U1NENkY1RyZ0FHUjBFRGNoeTZmSlVSeUFrd0ZNVzh5Z09WVWlaNklxbVBITGxhRU0wOTZxbEV1NkZWZlNiM0U1RVpYdDhINmpyU2dFbzBnMkZ1LXZVT2NoSFVJdXpnX3c?oc=5",
+   "source": "Kitco",
+   "published": "2026-12-24T21:01Z",
+   "metals": [
+    "gold",
+    "silver",
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Price to earnings ratio of LIBRA COPPER CORPORATION – NEO:LCC",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY01pLTlPVlhMM2w0dHRUbk5tMTVpTWF3MW1FRzZoSExFdlNWMUp4dFVnbExNX0RUSTBSdk02SEJUaU80UHcxQWF3OUFyMy1rSjFHUkhmdGNTZ2xJUzJjMWVmUEpFSzk3RmFZWWp0QmRMXzBEWGtqRVVLcm1teGg5NzBUY0hhOTFzMlRCS3JIY3J6Wm10LU53?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T20:55Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE9KWURWTWhld3ZueDVKdkVvTU1nRmJxYnE0U21kcjJNdVpyR1NWVHhreFl4bWlCYjlDQzNpMk9SLW1HTEhGZ0thMmlWbEZ4OFQ3ZExnWXZqcTFPQUQ5SUtvYVB3WHo0UmxxV2pQdW9nOVJHSXBQTHQtOGJjN1pWX0RXVWRnTEIzc0hOdFVUM0lrUDhsQjZ1T1NqX0xibV9jZ0RySFYyYVFIUy1OTnZaMUloeThPWkE1Vll3?oc=5",
+   "source": "Kitco",
+   "published": "2026-12-24T20:37Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
+   "source": "Kitco",
+   "published": "2026-12-24T20:09Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "The record, the plunge and the heists: Most popular stories of gold’s worst year since 2013",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5raTVsVHNpRnBMZ2h6WUNRdGdVYnM1MVRxMkV3cW5vYWdFYlQ4dUsydDkxeTlESGY0YkN1WWVYeUZqclMyeGl4cUpydl9xMk14Y2ZFVjQ4Z25ZdmVrUy1weGZnSG85OVY5Tm1iLQ?oc=5",
+   "source": "Mining.com",
+   "published": "2026-12-24T20:03Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold prices catch their breath for the second consecutive day and the Federal Reserve threatens gains",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZ19UWUQ5cXE0T01UcXZ2cWUyanRtZ1NQVTl3U05aNlpUWkNKS21yYkJkQzZPX0F4d1JnTVhqdkpocDBtcGdpZ3hPRS1uN1R1M2hxWHRFaUFJclV5Q3ZyQmQ3Qmt0RUtibm53clp0bmNmYkw1dlJtb2l0bnNGLVJhZmd6WVdwLTRtRzJONUI5NEctdG8zbWdOdWJuUkFqOHFudHl2bnVCcHNUb1pZWkRnbWh3aUcwZmdhVlZNSU5HWTZZeW9tMTBfWHBCN0dQTTQ2MlZESlk5TmpQajRKcnNOcjhUME9kYVRKZWk3LVRR?oc=5",
+   "source": "المتداول العربي",
+   "published": "2026-12-24T19:20Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMjI2MlRtb085bFk5Ym5IWG5qRFp5aHVKVy1wNUNmM1VzZmZHUzRtZnpyRk5XeGVLdW5pZ2hXNnBYR1FFSmlpVS13QTFlVGhPbTZhZVJIb0NwbFRTOE1hU093a1RTOFMwLXpETWtBZW1ya090MXJsMXEyX2NhVFhHNmRyQXpnY2lpWExtd1o2aFNCQUFPQ2pfeXJtUEhUTUR1dG1WTm9xMjZzSnREY0E?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-24T19:13Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value?",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQOFAzendTQUtSWWJaVExWWjR6ZFFoZmlaTGdDX0s1Ny1Fc3Y0QTRkRVhOMWFsUC1fbzV0bE1DeWNJb2xlQjZMVHVyNlFTUnhQZWl6c2hBc2N3MGgtWF9La2NNLU96WmFVYTRsZWJyQWJ0MWo0aUpsVGlWdjdlTlExRVMwOWI4X0JzMllNXy1Ocl9fYktkRW50LXJfdjJTTDQ4MjU4WUZsNEI2MFVhMDVfNkE4VnlvcjRZaldrbUs5c09lWGZfMjA1VmdVTXdQWmVxVGE4ZjZBZ2lOc01qeUo0ZW5XeFV5ZEowWGgwbXlOMlh1OHBtNUtVOVhGQ0x5VWU2UEE?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-24T19:01Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Copper Price December 28 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXRTbVNJTWhFUU1hVDl4Vm4zSVBiNjZHZVZ3VkNUeDZJaFB6VWhqbXFUUGY5d0h4Rjc1dEFxcUU5ZFhYRk1SZk1UdWJoLXNOZkFlZXQzMWNlNFBBQ3owVW55cFZJbFlZYVQ1WDZ3WFN4ak9QOFlhbEY1akY1VjJwWWU4RFRDWVJzWmNoYWRwVW1IX284Y0t3eXhXb1VJelU1Tk1BVUdn?oc=5",
+   "source": "Robinhood",
+   "published": "2026-12-24T18:56Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-24T18:56Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "What If I Invested $10,000 in Gold 10 Years Ago? The Math, the Drawdown and the Lesson",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQzJXZU5iLUZubnhVNmhpR2dOdXJURnY4TW42Z2JHZktkeV95WUhGM1l1dnpvcGVwTGVMeUxIaUpwTlNmc0ZWcjNLc2VLQUJIM1RLc3I5WENqbTRXaHk0NUUyMFhRXzAtZmFJdXFRM0JaVUk2VkN5OXZJbElxc3NGVWxNNlFDSlpZNkZkMEJqU1pPVnBMRGVWTW40VjlKZ1A5NTN4bGxnLXBEV0NfOXZGUHJIblZhcnFUeVIxQW4yRGZvQmFsQ0tlZkQwODZtbDEx?oc=5",
+   "source": "Medium",
+   "published": "2026-12-24T18:11Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Silver has sent a rare “bullish” signal—the third in 27 years. What can we expect from gold?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHdKbVdHNnVTTmN1YjB4NHJYdU81LTJnYzF0REZFazc3YVMxNWppVkVickNLR0JGR1B0cGJkVTJCaHZOOFBfRW11RDZMNzJWZTJUaUI0YVE4dkRiMmF1cTBXQUNmU2RwblkxeUpCbVV2a29nR1pXVnk5TmFUSEFIRUs2cGZzMTdFV05CQmtXaVN2S1p3RGVYcHZSM2k4bG94UEgwcjJ6cENBbUNvc09QVGJqYW00MDJ0ZUwzcQ?oc=5",
+   "source": "Oninvest",
+   "published": "2026-12-24T18:00Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [],
+   "tone": "bullish"
+  },
+  {
+   "title": "Kyrgyzstan's gold reserves more than triple over five years",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaeGJNay1lV280NGxfQWp2QkFDZlByTDIzZlBLeGhoc0xCbmxuc0tQR2pFMklrQ2lLdXdCN1B3eWtUM2ZCOFlIUmxPVQ?oc=5",
+   "source": "www.nampa.org",
+   "published": "2026-12-24T17:32Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "central banks"
+   ],
+   "tone": "neutral",
+   "cb_action": null,
+   "cb_country": null
+  },
+  {
+   "title": "Billionaire John Paulson Had $1.14 Billion Riding on Just 3 Gold Stocks, and Their Value Climbed $99 Million Without Buying Another Share",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONU5MVXphWGZBdDUzQ044X0ZiUzdfUkdQU0xXdzlwY1pmSUJTS095S3c2bmRVZEx2YVQ4bS1EM3R3bTA3NDlzNnhBYXZmaG5yeEdqQnFKVDVuMUlzc0pUUmdmVG1VbzR1eGFXS181X2pSTTl6NjQzLW1BMzdxQ2tpWmh3b1U2LXFiVzc0ZFRjU196LTZFMkFGWGdwQWlQajdhR1BMLW9vZmpVZ013NUtHMC1NYnU2TVNCbWtTdk1YQmxnSmdwNHNGUnEyRjI0ZVZuLW0tRjVld0VKeTExakJNRnNXSDNoM1ZfRVFrdUlzQV9WaG5TM1F1dElwVTZBeEhUckhYRjBlWFljQQ?oc=5",
+   "source": "24/7 Wall St.",
+   "published": "2026-12-24T17:26Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold Price Forecast — XAU/USD ($3,635) $3,854 Upside Target on Triple $3,567 Hold and 106.17 Dollar Dip",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQkhYcV9rbHNGTzZ6Q1o4X2VDZ2MxMkZSSE5IdUgwR1pneHhRNDRvVG1YcHBwXzg3Zm9MSG5TNUJWMlV0MVVFUlVpRGpzVnlkcmNXTV9OWGxJdGdBcWR1MmRsSkVKdDRXWE4wNzZzR3Q2RkNWeGp5RzF1RjRUdEZiNFB0dnBaem5FMC1zeUxYUUJwdkY5Mk83V2R0UVJzaG5DZDZXUzZocUZ2T1ZLNEhOU2JRRVczWEZw?oc=5",
+   "source": "TradingNEWS",
+   "published": "2026-12-24T17:18Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Price to earnings forward of LIBRA COPPER CORPORATION – TSXV:LCC",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3dhWDRfTnRKMnRSNUFYMnp1Ri1xUDVnTC1qOWlZMzBEZExmdDRydlVEQ05sZEp5NFhxY1N5NkNDOC1VZG9BaEttVGlqNktWUlVHMlhHZ0VCeVd2RzE4MzZ1VVlsUncycE1IUnFyUTM4ekpnVnRJSWlubHNVQXZfN0h5MEFDdHpMZ0hYbjJ5TzBmVE1fVDdzSzlla3NUZw?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T17:12Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Price to book forward of LIBRA COPPER CORPORATION – TSXV:LCC",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkluT2lTMloyV1A4VWV4SUUwMXhKd0FPWFA1U0NNVWlfbGxuNmtkemZmaE02dU1mMnNNUlpLakhKM0dBUF9KQmdmMlc4UDNPYjNDaWFLQjlLd2F4ZHk2S3g2Y2dhOGRvWmFmZ19EZlMxUHQ5bzczRjJZcWktTWxxNHFyZlh0b3k0VlBnR0RDamxVcEtiRWJOVA?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T17:05Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Price to book ratio of LIBRA COPPER CORPORATION – TSXV:LCC",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTRNYkhFM2VWN3RGUnc1UnMyVVNPTGM0UjVVUmRkNnNSZVRiWTZub3l4UW9ISlFUNXFSai1EbmJoWFppWXFSd042ZS02OFNiSHNuTlh6UzZyNjFMZkdNOWhOSXBGelhjWko3N3BtM0h0emVpbDV2bE5xOEF5eTR4dXZCUF9iZE53MWE3S05ablRkSXc?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T16:03Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Price to cash flow ratio of LIBRA COPPER CORPORATION – TSXV:LCC",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1ZyYWdhanRiQ2dBTzctVzU5enFaX1NqQXY4TExmSDdGWHQxckhCWk9MTmRpLVRTWmt5RjlSU3ZCMEo3SnlWRV9pSEExZzZZb0ctRWlvZW1GM2FGWWxuQjFjQU93cHhfLXJqQl9mQVlNVk1UVVpTd3hpUFpzeXRYOXNJNTEzcXp4WGppaTRhelpjb2MxMHBmZ29R?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T15:54Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Price to sales ratio of LIBRA COPPER CORPORATION – TSXV:LCC",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYllSQXJfQzZuZXpCQmRmXy1kN1hkZTV1MFJSdWFEUWJtVHJXMmo1MU9jbng1M05OUWZUSUpIMDFGU1ZCSHJfNFZ6QWI0X183YTcxUml1NmF2VldUN1FjMjU0QmU5UzFiTjAweHRhX3dxdEpJMnY4aXdZcU40NHdaOHNHVFZqRWNNd3U4bllmQVdJdzg3?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T15:36Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "India's Gold Imports Surge 76% as ETF Demand Grows: Is Asia Changing the Global Gold Market?",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUjV2d21nOElHakpSeUVVaUowNUc5UlphanBVX3ZKY21waEp5UHpSaHpxWW93Rk05UUFFWUJ2NkhOdGxEQ09iUFZidmdYYTZWanAya0RLZ2luMndTLUxuTkVObE96S2RFRFNzYUFVNldqeVpGNUtpNG8zTDJoWnA0Ynd5d2hvTUR3RTE5eXI5MkJfLV9KUFMwZWRfZEVmZjA?oc=5",
+   "source": "MEXC",
+   "published": "2026-12-24T15:33Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "ETFs",
+    "demand"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Price to sales forward of LIBRA COPPER CORPORATION – TSXV:LCC",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1FVWUw5VDEzM0ZqNVVuVHlXemNfSzVRS0tIS2dtWWZlUmxpQzNsYk5WdU9zbm8tZnlZN1RaYkFTVUxsdjhrU1VXV0tYamN4SWpiVGg4dlE1WWFuTnBVY2xxam9qeWw3aE9RUWlPTEtyRDViSWgwS2xGX1JwSldjLVV5aHp5ZXY0YUVLSU9qWDJkZXRPdGZGc1NB?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-24T15:25Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Rebounds as Dollar Weakens, but Fed Rate Hike Expectations Put Bullion on Track for Third Weekly Loss",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFhiR0diaVBtdlZpTlFKblBnWHE2WUZaeEdnUG93bmZVbUtxOFF1WHpZWldIUjNVMV9sUXN6Z1JrWkxMeGFMeHI5ZHBCQnc5NVFscUQ5UDdib2M1VWxiR3RDQVNEN2otWldTS19XakNYdFdqWlQwRUNkcGJQVmQ4SHRVRGxLRTl2N2JfcmhQampqXzlvcjJJYW5MT0h2OTc3el9SMENRVjBlclFDNHNxU2NyWE9lSjBjU21PX2szcHJaal8tMTBITll3?oc=5",
+   "source": "Tekedia",
+   "published": "2026-12-24T15:08Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates"
+   ],
+   "tone": "bearish"
+  },
+  {
+   "title": "Can a Gold Mining Stock Pay a Retiree’s Bills?",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRVlyZUVocW5EM2d3U25ieWxhbmhWYWRneXZGcGFuTmtGbHcxMG15SVp6a3ljell6NHBaSEtaVW5BQWRJSzh6YWc2M0lhV3FmWDJqUE1abGpSZmlSaHBoa2dWVXl4MkpxV25NVk03VFZZNDkyQTc1MnZZQ0c5Rm4zRA?oc=5",
+   "source": "AOL.co.uk",
+   "published": "2026-12-24T15:01Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "What I Am Watching Today: EUR/USD, USD/CAD, NASDAQ 100, and Copper",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeGpWanY5LWhza1RDVUhmOFozWWVrVFFCSmkwM2twWnUwYTJYX0VZVlY2YTIwWU1GbGpfRWltY0FBazNORmJHUTFYOEVLOFZ4d1hFR1JSVXFFem5ZelpnSE03WG1kT3NPY1ZCN0ozLWx2VDRUMjNGZmp6T3lGX0lZV19tcFhzMUFuWjU5NnJuV2VLd3J4RWVzS0VvT3RZVlJnR0dJNG5HbWxVbEVCUEtxaWlIUQ?oc=5",
+   "source": "FXEmpire",
+   "published": "2026-12-24T14:58Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPamk3dDlYSUFxcWdYa1pMMHNBVkRhaEVhMHhsWHk1MXdMMzF4bGFDV0dRdkI4ODBJRExZbUx2cXU5azZ0dGQybjlwUzFrU3dieHlNY2NXaG9ETnN2SHZPU2d3YVpkZnM3dWZ0V3NQWThEWjNaUXdvLUtEOEV1cXA4QUlGX25kWlBlRm5nWERxeTJIYzF5MjJRZlRmci0xWFVtX1NoQjdYSHNhYXgtbm5ZVHNLSnh3dGk0ZGNpRVdRRjZKdnhHTUFsdTVmTUpvQUNqZlN2RzVYZEtkaElxaDRYWWtzdTlTV3ZGX0lDRWV1TzBBZUVMR3c0YVNrQdIBgAJBVV95cUxOWWYxb0NJWG1RQ2U5bFJMSGhrdXB6ZzhRMndyRXJaVTk2MEwxZTdEVkNUanNtbUVLaUFWUmc4MnA3RlFCVk1McWZxeWtBZ19zMWtrNFMyMi15aFZkMDhwOWNic0lqUWFkZmVheFJDUk9JS19hZWVzX3FldlVWVTBmVUJRbXRjQ09tYlpqUWtXMW1JS1Y1YkUxbUpPOEpuMG5WZEtJZm93QnlmZXAycU1WaWNNeXdIZUdBX1NrNElNSTVBUDF2enA4ZnYxdzA4U2w4TGo3bFNzQ096TzJidTRQR2JsMjlicDJJU2xnT1M5anpIWXdmSTBpdk9Pb1VzVlA3?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-24T14:50Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates",
+    "demand"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "London Symposium video: Brink sees gold price gaining over 9% annually from 'reverse peace dividend'",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGdlT3pEaGYxS2toWjdYZ0Nnb2FZc3JFa1BJUnBRR1RnVndmOUgtUWtNRHhuMTEycWV2Z0tETklFX1NlZlRRck9TeGoydHBtUWtxeklBMDJKbERrbDRfWlZ2Y0dQVWRtMFZNMFJxSlpxd0RYOTAtX1B0MHBNdmtWYmVMdi1waVRfLWFiYk9kOGMyZGM2U3VtYTdOMU5mQWd2SUxUSlM4TzdBcjh6STVuYmFQWnpPbmJ6NmU3UjVwalJOWkUzWV8xamRtXzFsQzExcnB3?oc=5",
+   "source": "The Northern Miner",
+   "published": "2026-12-24T14:39Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold price today Dec. 24, 2026: Live spot rate and historical chart",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQzhmazdqam5IbjFuZ1E2cVpla3hwbzVfaWdIek81NzFZdDdVNkVyVWpZd0xkeVEtY1NpbG0xZnBFbkdNRm5uMGVnZXJkWTZrZ1lTb1dWRjE4dWUtTFV2OFE0Y29pNVZJMG8yWFJfemp6VEhpZ2R2UEV4cnQ3eXd5QVJWS1M5NnV5bHZVdmU2dkU4TDdPdzg5WA?oc=5",
+   "source": "New York Post",
+   "published": "2026-12-24T14:31Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Current price of gold as of December 24, 2026",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15Q2xiZU1femJFT0VncUREVUhKQjJGenZRVDdWbktqRllDdzBJa1NmZ2FTa2VPTjNJcWw3ajAzUTUtckxvckEyREtucTM3dkpOZW1CQTJFTzgzVGdiR1dHY1c2Qy1XaTlmcUpGb3NR?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-24T14:28Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Silver Forecast: Fade Rallies Near $45 After Orders Fall 1.6%",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUVY3S3FhY1BIQnI5UlpVNy1IZ05HcFhPSU9BLXhxODgxbHNaTHpMRVVrWVM0TzRSWUxtV2tzZS1IU1lxNC1iczF1TERXc182YXFlNDRmNndTRHVTaThIR2FPa0hKNmFWeTFHdU9TazMxZXhmSGx2TENfX3RHSDB1N3RNRUVjZkhmUVRORXVWMm0zdmlVdmZCT1VFdGZnNjJnWEhHTkZvYWVuQWtlMkE?oc=5",
+   "source": "FXEmpire",
+   "published": "2026-12-24T14:14Z",
+   "metals": [
+    "silver"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Asian Gold Jumps More Than 1% as USD Cools, but 2027 Outlook Remains Gloomy",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yT1hwNmJLaTZ5eGp0Z2ZEeWRlOUl3VEZSOWZiSTQ0QlRzYlpVSEd3ZDBWOTJEWHd4XzRPZE5yYkxuMnN6NFV2RzVmYnIwcDZ0TDFta1ZRZ2FrdWpKTGtXVjc1ZXZJM2lEN284OTZpTzhOM3NJdVE?oc=5",
+   "source": "BigGo Finance",
+   "published": "2026-12-24T13:55Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
+   "source": "Kitco",
+   "published": "2026-12-24T13:54Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
+   "tone": "bullish"
+  },
+  {
+   "title": "Liberty Gold Corp. (LGD.TO) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDT05CQlhFeUlKYUptX28wMG1KZFQzSkxDaWMzcW5EZVhESk5EM0poZFA5NDlJUjBCcVhTLVpkZUZTUjAxQU4wMDRoYXpNUl91V0ZzVQ?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-24T13:14Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Down 20% from Last Christmas Eve, Silver Drops 40%",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcjhneVZGNzB3Yy0wOWN3dUEzVC1XbVZ1ZXlvaHU1dThRMXhrTW96SVJxVXoySGw5Y1ZuZXIzV0EyZE9INnFyWEF0UU5SSk1Db3pyYy1FWFMzcXB2VEtiMkR0U2VjVkVXUi0zNVVqN3gwQnRIcVRhdXlmOGFfRnZDTlZDcTFNMTBHalJlWWVkVGlzZDRmZEEyWQ?oc=5",
+   "source": "BullionVault",
+   "published": "2026-12-24T13:05Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [],
+   "tone": "bearish"
+  },
+  {
+   "title": "Current price of silver as of Thursday, Dec. 24, 2026",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QbHVlNE1kZnVUYTk3Nm5sRk1sU2tGY2hLY2pRZk9leEVEb2pld1gtTDBBaTBfVmhkN3hhQ2UySWQ4bGFMY1g2UWNMZTdxZDhGVFNIRnd2aGhIZGVRRjRFbExUWkJ3SWgzSVJrbThCQjc?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-24T12:58Z",
+   "metals": [
+    "silver"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Is Gold a Good Investment Now? 2027 Outlook",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWdSZlliXzJibVNZYkJVc2tWbFRBblJWeC1FTmhJenY2Y0Z1aElmRUxFMnlWTDFYbVJnNjRWUHdFQ3BKU2FCMGR2OGc0ZVhzWUo3cXkxdjBKZWRodUpFYTdLUml2RjJyYzhxd08wWDJGOWFjQmZxNHZpdUJFNmVUMGc3NzdILTl2YlllSmNpRQ?oc=5",
+   "source": "LiteFinance",
+   "published": "2026-12-24T12:24Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Market Overview: Will Gold and Silver Recover in 2027?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPajRNaDdrSDYzMDBjY29xRDNFY0VDZF81UnYwdll6d0Z3TnZZZHU5aWhMMjZaVmtUMWVWVkhUN0NCNW5pSHdyeFRVWE5fejdEMldfekRoRDVCY2dzQXVRbGFSeTZSYjI1RzRTR19mdE5McjRVMm9uQVU1M2k5UUhwbWtDNm5vLVBVbVZ6ZXVCQkVsRFJh?oc=5",
+   "source": "Holland Gold",
+   "published": "2026-12-24T12:06Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [],
+   "tone": "bullish"
+  },
+  {
+   "title": "Gold prices crashed 24% in 2026: Should investors expect rate recovery in 2027? 3 factors can add glitter to metal",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNV09WaUo2Vkt6RjNha2o1MkVwSVg3Sk9aT3ZPZFBHSi1Ec1cyMnlVLUh3c1hZWE81d0lta1JzSEp4Z2J4MnpRWUlaS2RteG9EazVtbGFhakZjR0Y5R2xCUUJ5d2FXSXUwRzBaQzJ5dGRpQzM1OU5QYlpHaDExT3BXS1NwekRsTS1WdUs1Ty1KTjM0RUdqRUpUZ2hUUnBELVZOcnRFT1lhTE5lcDM0TGpybE9hbDVJOFFCcFd6MUp0R29KNVd2cEVoeG5naS05a0gtODlKd3dMSTRQUGR2UjMzZnhYR0lvZjd5X3RYbUYtS0xmU2ZZeVpGem9YYjFtVWJKRjVLdTE1a3ZFMVHSAZACQVVfeXFMTi0tQ1gweGZEY090Ukl6ZGxQc0dOdS1xWFJYYzhLc0Z0Z2xJcXg3dmFCaUFMYktQSlNMWk9GZmVyOW5Qd1dWZkRPeEF3c3JtT1BESlNVdFltTHRNSGlfNFQ5eEpRVFI0ZG53OWFTT3dBa0VFbU5SMm1ubFVUemlXTklqRVlDRzQtWEFqNDc4Y2l1bWhkWTVqM1M1bUF3R2ktalNVRkNwMFhjeE0xR3hsdHB4VjRRejZ4RHRCYXZlVjg1ajVXdUpoZV9QSzVHdVRvMjlUd2szV1dINkEzc3hxTHJlcl9wLWxZM1dSdG5lUE1UckNsdGctRTV5M25NQ0NvQnBlWENJNzFSTTdRcVJTOGY?oc=5",
+   "source": "Livemint",
+   "published": "2026-12-24T11:52Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Daily Gold Trading Report - Thursday, December 24, 2026",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWpNblBELW5ENmE5TTFrd2E3QTRqSnNNeXY5amtXOFlEbmUwbXhYeG5HVDlJc3dVX2RtaFUyYS1rc1liR0U0VU50ZlFSMFU1dGVoRm9SajFJQjZJcWJNaGZyLXhjeWpUT3FHSnMyUGQ1azM1bEx5dkpqMTJ3cF9aS282ZDJaQnZ3a0VWMC1qdGN1VTJIU1VuVTZQZ01TLXBhMG9ubGN0c051MmtF?oc=5",
+   "source": "Investorideas.com",
+   "published": "2026-12-24T11:45Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Los Bronces Mine Ordered to Continue Production Halt \"Supporting\" Copper Prices: What Is the Actual Impact? [SMM Commentary]",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTVBaWkthRjVsZE9ubHE5SmRtbC1wUVB4SlR0Y2tCc29sNHFCS21CQVYybWpmQ0c0X2JwelctREZRTnNFSFNqdmFfUUdFVzN6b1QwYjRicWM3LVdwVUVEUS1CVzg3b0xLOEVZV3hCUmZJVTdXZEsxY0toWF9FR0hkamk0d2VSOFBDUVVDa2NBNHBVT3d6VEhWbGlUTS1oVVlpN1JRSmw3TW0wS053Q1RwMzFJckd6VkR1SmV6c2VVSVU5Q19ZeTJNV3pqWEtCYmVwVWFWNVI0QjRVQ1JUUkQ4XzBpenI5YVRyM2tnOWVTdl9CblNjazNTSmZsT09MUi01enBrUGl2c2xlRFJabzFSQm9HakJjdENGYTY3UDNR?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-24T11:33Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
+  },
   {
    "title": "Gold, Silver Price Outlook 2027: What Top Global Banks Predict",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS25hOUFkUGd1SHVGRHNVYWE3V2U3c2d1cDVDaTh2MkVvSXdoakMydGZBdWtYRWMtYWdiTndaY2ZsanJOdGgzWUFkdExrWVhmai1VTUxFT3I2NFZXZkNmMENXMjFhTUNETE1KZ0NIZ1NrVEpwYm1rRF9NSmpkQ2RrUVVmR3ZkamNhTk1UY192WjFfRHBFM0pDNWh1WjVKLTFJZy1wYTkteDJCTmFiNW5PTFZFa9IBuAFBVV95cUxNdjMySHk3aUNsa3FNZjVoR2JCNW9SbzV3cjREUkFJVnJhWFlNV0xzSzVlc2k2NDc2VUpGYXJOWU5sMmRxS3l0N0o0a0F0T3c1Ul9YXzMyRXNzUUdleVJoV0VYVXp4QVNfdE8tMUFERDJNUVBHWkRyU3U0eEpBNzdSQTNxQU0xQk5JR29pLTItZzVqTm1rSkl6N2JVR0dSay1pbTlTVUVRclh0aHdOeUhyOUFkaXM5Rlph?oc=5",
@@ -15728,32 +16577,21 @@
    "tone": "neutral"
   },
   {
-   "title": "Silver Price Today on December 24, 2026",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekhCLWkyb1dWbDNmZkZ1RUNBc1dHb1VxRjg2aWoxWWF5TGl5TV9Wb0lrV0FfcVhBd2g3TjF1Q1JTUlJkbHo5dWJhcG9TTDdtcjd2Vy1MVEE5YzVJMXBpckl1X1h5ZHhWcVY3MVZGY1ZVUDQ3Z0Y4a2FINUFnWTBVRElfX2hHaDRLRm1KVG5ZMGxDRV9ic0dtOF85S29EcHF5c0c1NFFR?oc=5",
-   "source": "USA Today",
-   "published": "2026-12-24T11:12Z",
+   "title": "Copper cathode rod market fluctuated continuously in 2026. Where will it head in 2027? [SMM Analysis]",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOYXRBbGxFN2lnSFN1dHUxR0p2dnhSNWpsLXVtanFpS2RVTXVrQl84RHNQMG91a2dhaklFZ2VYVVloNlF5QWxvNlN3MGRLRGpzdno3OHFxYU8zbU9jVS10WlJRNWZuZi1OTGRNd1RTMGVKcXo3aDhoSFdJRWR1bzhJMnRrdVBtbVlrWXYyMnJyamxoZHFILXY1Rnp4RVhjY1hTVkNEX1JodEIxM3Y2b0Jwa2xadWUzcE1nX0I1RXo0bW51cG5NUERXZDM5Q0liYVpRMGNrYy1jN0paNHdGbWlDQk1ZNGZscHZSYUpkUHFDYlJxM19OeU1lVFFGR3B4NVlmeUE?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-24T11:22Z",
    "metals": [
-    "silver"
+    "copper"
    ],
    "topics": [],
    "tone": "neutral"
   },
   {
-   "title": "Gold Price Today on December 24, 2026",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGVqM0pPWF83X1JpSG1JR25zYWpmLVBvR3lUVzdDQlFUQk9wUWlyM1EyeS0yOWVtMzNNWDRxbjh0NFZWc1Bya3hONkhJbEF4Wm83MkdENEhTOHdXVDN5V2RxNUtmellaMWVkbHZxbDV1Q3hJNUpJRUxmY1NaYnllbkFSV1R6QUhmQU9rU3BEZ3M2amUtcDJTQmZnbk54THktcFlj?oc=5",
-   "source": "USA Today",
-   "published": "2026-12-24T11:10Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold gains ground above $3,600 but hawkish Fed outlook remains a headwind",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQzBLQU9uYkN4WEN0dVVWd0xpT2lYNWdWeEFYb2g1VGdHaFQxZG5ra3pIVXY2N3c5QnhvVTNIejhpM0J1X0pqLVc4cy1FMnV6Yjd1TG0zTkpwVzhOSUJyWDFlSXJOMzJqTFh4aXpmYkdDTDJMS2Nxd01YZUtsTWUxWk0tSkNfRXlkM083YWNOV21wRHRBRXBTdGdGWnlIUXQ5aldvaUQzS3hMZkFQei1WZEg0cVpsQQ?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-24T11:06Z",
+   "title": "Gold advances above $3,600 despite headwind from hawkish Fed outlook",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbWYtQlNHYXdvQUdSYTJjUmk3Mkw0bndoX0UxOUUzTHhIdkcySzV5OEx2blZkMW5qQnpUSU1SMmRvUk5VQzA2Vm8tZk1WMl9pcGUyU0t4U1NMSS1OclIzRF80aUZhQkh2ZzUtcnpwSGxaajJlbm1zS3NsN3N0UjY3NmQ3WEwxMUlnOUNqRTZOMzY1YllpbVFZVS0xMVN5dE1uc3AyZW9rM2l1d0xCRm5wVXZ1NDFoTk52eF83Yjc3TWEzeGlYQVlTNXNPZGNxd2VrbUpSdDRuOHg?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-24T11:16Z",
    "metals": [
     "gold"
    ],
@@ -15761,7 +16599,59 @@
     "Fed and rates",
     "bank research"
    ],
-   "tone": "bullish"
+   "tone": "neutral"
+  },
+  {
+   "title": "$3,600-plus: Gold advances despite headwinds from hawkish Fed outlook",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSjBXVkpuNmcxQjFuN0tITUVySnhUb2tOemFrLWJPZVp6RUpPYmNuRm9wTjlBbHRwN0I4bzJ5LTI3Q045Z2ZYSU5MalZvbUlzSl83ZTZ1QmV3dFh0X2NLbHRrZ1JRSFpQYmFkMXJTcFRmaHg5OFdNbkZLbnNnR0NFcGg2OGVzVjNmTHFPNDBqN1JXQ184cFVBaWlRVnBwR1hvdHFCMUhaYXk1RkZSNVdzSHNUREItQTlZSzB1QV81akN5aUVwbE9TaTBXWVNhakR5TjVNcjh3?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-24T11:15Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates",
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Silver Price Today on December 24, 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ2pHNXdEQXg3eWJFbWV6YWh1SnNCWVFwbmExUUdkLVB0Zkl1MGgwbF9WdDBvX0dWZ3J5aGtoYk9nZkN5Ml9uaUV0bi12QW5Od3lRY1FGZ0w1dnRCZ3I3cjdMOGhIN3lBZTFBREpGWV9RYktSRFUwVW4xRlZDdEF5N2cwQllnUE9hek5ZcUtLZVJteTdGZ0h4dE1hQ25ybzN2N0FOVldCUQ?oc=5",
+   "source": "azcentral.com and The Arizona Republic",
+   "published": "2026-12-24T11:11Z",
+   "metals": [
+    "silver"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold advances above $3,600 despite headwinds from hawkish Fed outlook",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXJvbGJydnpTUEoxOU84bndfcXRPTV9WMlNsdkQyd3VFUGVZN0NrSnItTnJacDBKa202Tl9kOHBPNEpEdXJhLWJtd1FDdXFsdnJFU2Ezd213cWp2RVM0NTkzZjZnV1M0WlFidFNydnhIZ2t2SklmblFGTkJLOWZYaElHaDVEbk9pRDc4UkJSbmZ0V3BQS2drc1ZNT0FFX1R4aGM0Q0tsX1ZfOGF2UkRzNXVZZGlnLUVkUDNieDk2LW5ITW5PazJwSHNhODBEeER1MEY1X0lUUkU?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-24T11:10Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates",
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
+   "title": "Could Existing Gold Mining Assets Support the Next Development Phase?",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeDFINUxOdm1TcFpMU3I4MGg2S1F2MmIwZjQzNzlaMkVUel9YVGhWMG9fQzhmVVNWT3VvMnZITzV1RGtyMWRZSFF4SWNVLTMyR18xWWFFTDFLX2w0NXhaS1lnUWY2MlZweS1fYlM0SjFDQzBfSHVHWXJmNTliUi11RC1JQ0ZSbFJwWVg0MWxhMzNHRkVmX2YzSXdjQzJHelVlRGoteWs0eGRZb0ZsYkFJ?oc=5",
+   "source": "Kalkine",
+   "published": "2026-12-24T11:05Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
   },
   {
    "title": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
@@ -15778,16 +16668,15 @@
    "tone": "bullish"
   },
   {
-   "title": "Gold rises as dollar eases; Fed rate hike concerns linger",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-24T10:29Z",
+   "title": "This bullish setup for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ19OMTJBUkh6OGxvaG1KUVJoNHRHMG15QWZ4ZWZuZmk1RFpORGZOeEJMLTRrM1dOdXNnMnlpM2VrdFVOTnY5Z1ZGeHNYc2c5RkhaYXJQeEJRZTZ4TVdoUWxSWDdnSURUakpXZUtnNnFuUHo2YjlDR01YX011M09QaTdSdnRwWENEekdZc0wzYWpJdklxLWdoN2RMVEE2cEdyR2hZSzV4Vl8yZWxsdU51UENDZEFYLWNhYWluejB6TEl5cm4yaWktT2llVVg1eEd3XzdFdzg3YnM2NjlrVEYw?oc=5",
+   "source": "MarketWatch",
+   "published": "2026-12-24T10:37Z",
    "metals": [
-    "gold"
+    "gold",
+    "silver"
    ],
-   "topics": [
-    "Fed and rates"
-   ],
+   "topics": [],
    "tone": "bullish"
   },
   {
@@ -15841,45 +16730,26 @@
    "tone": "bullish"
   },
   {
-   "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zUVlERVFyOEZWNGpmUzdmcmVRZVpraktwN3NlUFpfaGNacU92bzVDODI2dUFYSlRaWWlMNHl4WDI1N2owYmdyUWIwSEJFYWs0UU9JRF9jODRVNlJGMkhmMUhwekoxYlk?oc=5",
-   "source": "CoinCodex",
-   "published": "2026-12-24T09:52Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-24T09:17Z",
+   "title": "Banks predict jump in gold price as government deficits rise",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU1JVGc0SG9vSEUtZVB5dDdzbWd4eEZOTlhxcUQ1MkJITm1HTEhEX2VIQXluZm1rS1hUN3FSSFZXQUxuMmFpRk53NVgzTEk0V2hPWGh0NGR3Vnp1aGpzYzV6RFM1YzhmRVJJeW5Qd2VWemFFLTZySzNLOE9BZE91NUlkd05TU09nbmlfNHhQTWt3WjBRbTdVNDcySmlFV0I5NHY5VGNn?oc=5",
+   "source": "The Telegraph",
+   "published": "2026-12-24T10:00Z",
    "metals": [
     "gold"
    ],
-   "topics": [
-    "Fed and rates",
-    "bank research"
-   ],
+   "topics": [],
    "tone": "bullish"
   },
   {
-   "title": "Avino Silver & Gold Mines Ltd. (ASM.TO) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1wSFJLUzRySTMtY3BkUldRUjVxbWFSR1d1bjJ6TGZ3ZTVGNy1FRXVwcXFlUjljWXJUeWFCc0h1ZFppSG1zN0tvekhmM0NlaktSN294bA?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T09:09Z",
+   "title": "Silver price today: rises on December 24",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnBKT3NFeFVUOVAtN2h4WHdvdkpnREZtbzJoa241SFNXWkl6b3RkdkVFXzhkV3VQTFV0YUV1SWk5OUZ2YW1PTnJNaWVwb1dRczdQSlNNOVJDZ0gzT0NlcFB6UXRWYXFaNDBCVkZkU1llZDc1ejZ0Y1NnLUs3aU1pRklCMGpkSThEaFQwelFlZWtEODJtUE53LThBejhxWGVydE8w?oc=5",
+   "source": "FXStreet",
+   "published": "2026-12-24T09:30Z",
    "metals": [
-    "gold",
     "silver"
    ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
+   "topics": [],
+   "tone": "bullish"
   },
   {
    "title": "Gold Miner at C$242, Targets Up to C$380: What Are Analysts Forecasting for Agnico Eagle (TSX:AEM)?",
@@ -15920,15 +16790,17 @@
    "tone": "neutral"
   },
   {
-   "title": "Liberty Gold Corp. (LGD.TO) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDT05CQlhFeUlKYUptX28wMG1KZFQzSkxDaWMzcW5EZVhESk5EM0poZFA5NDlJUjBCcVhTLVpkZUZTUjAxQU4wMDRoYXpNUl91V0ZzVQ?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T08:58Z",
+   "title": "Tight Copper Supply Gives Chinese Sellers Pricing Power Despite Weak Demand",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWVtNldTWTF3SzdnekkzWG9WNXBEb2JWR2ZXb05DbDJQblFxVE9QWWN5aXJsVm95QTVlSWVvT2w4Ty1fWkJvYWJkTzNLc3d3NFpDNVhOd21iNTd3bml2eXg0ei1yNEhUV0VKclRaUG0ycFg1MUdXS1ZpLUtOQUFWN0ZYT282eGNHVFFfUFl6b19SZTJaZFBRWC1DZ2p5ZS01WmJKS0V2MnI2eGJ4VHlF?oc=5",
+   "source": "Crux Investor",
+   "published": "2026-12-24T08:55Z",
    "metals": [
-    "gold"
+    "copper"
    ],
-   "topics": [],
-   "tone": "neutral"
+   "topics": [
+    "mining"
+   ],
+   "tone": "bearish"
   },
   {
    "title": "Gold rebounds as US dollar rally stalls but faces worst year since 2013 after falling over 15%",
@@ -15937,30 +16809,6 @@
    "published": "2026-12-24T08:50Z",
    "metals": [
     "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Los Bronces Mine Ordered to Continue Suspension \"Ignites\" Copper Prices: What Is the Actual Impact? [SMM Commentary]",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORjlaMFhlaTJNNThuQkpRWEZwbms1Tkl5Vi1SREdIRjJGVHJmVjhUTmZlUHFqalpMM1d0RUZfMFhnUFdXSkJpRi1WOXR5NnotNlpoMnptb3Y0bThMdXF3WF9hT1p2dWgtSGRzUUw5Q3NySnpULXNua0IxdlhOYnNySjBJY2MxWmYzTnFaQ1dEZ0hLMm5pSmdRTDkxOGJnMW9ycEJIWHRIVDlTUENsdllGZTR5RlpPdlI1bTcwTHByVHhxd3MwcEhKaGxSQkE3VDBXdkhuVUhaeWd0QUh5NFdncHhkaHlRNlVuZV83dENnS2V3dUVBU3ItSmxRWHdTWk9MeFR6c2pPWFRaX3JmcDRPbVFwYw?oc=5",
-   "source": "Shanghai Metals Market",
-   "published": "2026-12-24T08:46Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Copper Mar 27 (HG=F) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80dlNVXzhuU05EazdpQ2wtbUhqTDRXVDh6d3JwdUlpc3VfdGw3TER6S0x3VTNRNllFRlozUlVJSldiUXZuYWFZUEJLaUZ0VHdoYWZlWQ?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T08:14Z",
-   "metals": [
-    "copper"
    ],
    "topics": [],
    "tone": "neutral"
@@ -15992,6 +16840,19 @@
    "tone": "bearish",
    "cb_action": null,
    "cb_country": null
+  },
+  {
+   "title": "Gold Price Forecast: MCX Gold, Weekly Loss and Levels to Watch",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTkMybUJaRURoZWtWTFUxZ3o1THliNjFZWkllc2FVLXpBSV9SRGUxc0tFOHpfVnFMRFlHSGY3REphYmR0aG5BUkxIaS1sOTBURXJpR1ZMdUp5RTdldnQ1T3dCNl85OXlRdlpiYzVHcDU3WXBUdmRlR3pBXy16dVNTb3VHZVlTZVJvaGc?oc=5",
+   "source": "Univest",
+   "published": "2026-12-24T06:51Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "bearish"
   },
   {
    "title": "Over five years, the National Bank’s gold reserves have grown 3.5-fold.",
@@ -16062,20 +16923,6 @@
    "tone": "bullish"
   },
   {
-   "title": "Gold price prediction: Will gold drop to Rs 1.18 lakh & silver hit Rs 1.26 lakh? Check outlook on Decembe",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPd21kWnlvTExoa1ZvZjhhLTVYLVB2N3RnWGw4WUNxQkFaUG1teE1UQWhYbklzbjJDRzB3RDNCOHN2TkpZWExrbkFLMk1IcWZWblVmS0UwQmhpa0xsQWhXUUhTbUo5aU96ZHlFUlVsNTdDYjdYZHMxb0h6em9WMzZIMjM3QnZGQ215X1NRdUg5LUNHN1ZJYjNaRmpEc1lwU0JzVXZlX0JNUDMxOXBSS2hONENIOWdVTTBvdVdIWlQ2UjJtLW56UkdGNnZtMnhQQ2lTWGdXNDRVblZaN3dlTEhPWXZ6V1BqWFJlSzF2ckJGdUdPR0h0MUtoSWVsd1ZXdjFDYXpkVVhneUx0SVpXVE1mSzJPdk5RUEktWndCYXdwNlZpUXNoZHRFcDdMWUd0Mlg2NFdZa2JzdHZId9IBvwJBVV95cUxQTEEtY3dqQnFhU2YyNmtRZ0tPdHFoVG5oWkhtNDVSRU56dklNQ0dsblMtLVNxSXZhbEJiUzRzY2tacnZIb2tjcDNoaUJielNxNW9vZ0J6RGtNMl93VjFPMVJaOVYwVDhyMl9ZbHJhcmt5NE1GSzROT1FzYzhGWm90eTBHU3dfdVk2TVZjeGlXTncyM3paS1hQcFVvNVc2NkZKZ2Y4by1kT3FXa01aV3RZaUlIdVdVYmZ3ellWdnRGcEEwMHNEY3BxTVRfVjNtUXZaU2JwOWRnUGtHQy02LU9RM280NnVfcUR1ZDI3OGpxRUFGOVBZaFBSWU5vbEp6YWFGRVVSUVFSMTluMGpUUVhVMjh2UlpCeTJGZkw4Mm44ODlEb1F4M2ZqVWt6d1BPTjdUbWp3dC05QktZOXc3STdF?oc=5",
-   "source": "The Times of India",
-   "published": "2026-12-24T06:18Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
    "title": "Gold price forecast: Bullion heads for weekly loss - Is the worst over or another crash coming before 2026 ends? Outlook",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTldzcjhxckU0dDFNeGpZdkRwMC1MdEtRMF9vamxhUGhOdlU5dl9zZnh3SURKOXZmS2ZqaVFkWXQxbTRqdFk5Q1cybF8zRlVKTTEzZnlnRHhPMDk2Um1seElMcm83eTRIeE1DaHlyY1RDZEotcTcyQkg1ZnhQNjliLV8xWTh2X2Q5SnY0SXhKN21kWVF5NGVKZFRsMXdkTFAzZ0VhSjNZY3JIQkhCVnVWbDJfUUtNd0I0WGhDNzRDbTVOLWNNRF9qTTdJUE1kSlVZRmk2Z0s0ZGZzdnJOUVNxZ1diVDNlWUtvcmNQeXloVGhYOW1pZGwyRFg0WndPZ21mWUlBUGtLNVBUVHc20gGSAkFVX3lxTE9YYnlxdUNjSkhTNE5Ya2NoakxMRE9nR0xGOF8wNG9Qb2FBNVhCRmxoM2xucC1yM3EyZ05Idk1iMXBCV25xRUZpY0xNUmZ6bXk1UTZMdmJLNDFJbjYyVXljWVh4T2paeGV3UWJER2ZvNmlHV08welVyN0lsdFZPVkhDWG9jcEZSbWIzRkZvLVFTZFJOM1gzQ2JqaG00ODhYVFhEMEhIM2pwNE9laGZYSTE5dzFtdlRkdFJVOGJxa01xbkloTzJPRkhPS3AxWHhoYmxUMEhWdUpXX3o4cS1yaklDVHpuT3VMallaR3hUVk1NbmFfRGJJOWlOVkxYc1RjMlIwTzNuS1VzbDdiUC1FYnZIdHc?oc=5",
    "source": "Livemint",
@@ -16102,19 +16949,6 @@
    "tone": "neutral"
   },
   {
-   "title": "Gold fluctuates as traders assess Fed rate path after US data",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ2hiNHlobW9RLXRpQ3VZVmNNUXVhX3FMOHhuWFAySmJuNlZnVzNIazVhci1PbUxwTDFpaGpjR1lFZktvMzY3U1R3RmlIQXVsekt1eUZkM09HaTlWWlh5N2hHY2ZEcG1PTExUNlRmX194QlAwakt5YmhXUi1XWjlsbDRyOXFKZkpjaWZHTmZ1WmRQWDZySmRNR2VNVy05TV9RQUdDc005QQ?oc=5",
-   "source": "Moneyweb",
-   "published": "2026-12-24T06:00Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
    "title": "Gold, silver prices in 2027: Why silver could outperform gold as investors turn to precious metals",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbk5Ca0ZiTWlvQnN5TTdWOTdpX2JSU21NNVVJZFJPU01tSjE5Tmh3Qk5qSmY1UGhKOGJkUlhEc2dWLW5IQ3dPcG5jQ1FHZmtpam5CQzBzYkxiaXZHRjdpY2NveS01VWJZSEJfSDNqZmt3VGtDTUZncHkxT1FucnlKblFtcWx3U2h3ck9ldVlhMmpvQnBwMkdpWUFsdWJDS29ZTjZDYmYxQTcwcUUyZEZoTE9wUFBlRHlUdDE2OXhwRWZ0bl9tZjB2LVNGa1dyRDI5ZlFCbWpuMkpZbXZJS0xIYW1jeGRRNzVqZFBaM2Q5OGFUbGdkUzZR0gH8AUFVX3lxTE5RQUFjWkhOSWxmcGxVc0YxcmdvU3RDZ3pnQXNoVlFmWm9MTGxjWmx3RUN0N1JfSWVuNERhNEViVzdVVDVQV1B2T3I5N1VLSGc2Smt3TnFfMEMxMHQxelhacEVpZGhMOXJHTWZSUzlRXzI3VXRKZ0hHNUgtS1JUemdVcHZic2hjUGdfZ1ZqTkd0dHY1YVBXcmhWWDFMUnNyTWdjczBsbXFwUFg3NWJIcTNEdVVEemhlN3JZR1A1OXhLVDIwRjIxbXRqdGJGN091dmgzaEJ3aXhVS2lidjBfZVQ4ZW5ZbGxXd1NPSE05b1gtd2NDbFhFRkRGZWc2SA?oc=5",
    "source": "Livemint",
@@ -16125,19 +16959,6 @@
    ],
    "topics": [],
    "tone": "neutral"
-  },
-  {
-   "title": "Gold (XAU/USD) Price Forecast: Buyers Defend Support as Recovery Looms",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGk5NDhwODhIVmtaeVhFTVY5MWFCd0trOW9SWmVPNW1oNFE3R1FoQmFPTWIxM24taUlhaFRfbDRnZHVWQlgxLU9NTWI1WW4zYlVZM0FwamhJTTluVF9wY003c3FjZi1nd0s4V2plUm5RbUNlWmE1MkZvcjhaZzZ0dGVqcjE4SE9STzNWN3FMSVNVVDdQcjd3U3VWZnZtdXNaODJZanJCWWpiWXhRWmtVVVJ0RDBxdmF1WWc?oc=5",
-   "source": "FXEmpire",
-   "published": "2026-12-24T05:38Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bullish"
   },
   {
    "title": "Gold Rate Today In Patna, December 24: Check 24K, 22K And 18K Gold Prices In Bihar Cities",
@@ -16193,6 +17014,19 @@
    "tone": "bearish"
   },
   {
+   "title": "Where Are the Opportunities in 2027? 2026 Review and Outlook for Copper Enamelled Wire [SMM Analysis]",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQTWpidnZIMWhURUxUZXhZUjBxczl1Nko2bU9uMzhoQklJMEZfc3BuZEZmUmFybHR0RG03cWZ1OHgxeWhKcEVSMF9sQWVGQ1A5M29vYWtqSkxwME8tY3FtUXRBTGNDT2hhLXNoc2w1T3R1dlBrUXRVZ3NNSVVKb0pDS3NWZnY1S1dFQlg2aWM5WDVmZUZtLWxLanhHYVlTM3NwcG9FMHBoUjYwOTR4VVduSmVCdVNJRDdGY2NjNFlyU3NwZEdUOXRZMzNTRU1ERUFteEZObDFoYldsNFhtM1N3TGUzUXV4eWxGaFFENWoxZmFkTHBlQ2FXeE05RkxPYkxfMGtz?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-24T05:04Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "bank research"
+   ],
+   "tone": "neutral"
+  },
+  {
    "title": "Copper price holds above support – Forecast today – 24-12-2026",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdlNrd3lXcS1KQ05mT1VCOXVMLURINVRUajcxZHNsS2R6OUdHOFZyV0lOeTZpTXg3bi1LVWhFUGliY01wZ2JuVkNfWGg5WlZqZE1kbmtYdUJnNEFvcnNEdWtuMGR0dkU3aU55ckNXUEU2WkR5dUhUT0RlVzlzOXp4cFBXd1hNYzFaYXBLOGFzTEpCbTktZU1SNF9PbGdONW1DLVJhNG10bE5IUGEtVnBvbDhzeFpFOWtsMEhqaGVlSEhjX1NSZnV1SzBFWXZpRVNhaGZQV1R3?oc=5",
    "source": "Economies.com",
@@ -16206,15 +17040,28 @@
    "tone": "neutral"
   },
   {
-   "title": "Allied Gold Corporation (AAUC.TO) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tUUpuTkxzZ3BraGk0clh0MERsTURyWUswRFVHa3VyT1Y0N0REa003UEE3a2ZySzJUWHpkbmZjWHkyX2ZJU1V0aXdXLW5VV3JrdmZVeVhB?oc=5",
+   "title": "White Gold Corp. (WGO.V) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwNXNBVXZkTTNYN2VfX2VQZGViNVFBRF85dmxYU1d2NEEwc3hJU2drWEFsVWU0OHNuRUxkN3JhS3c5Mm9XN3ZFYUNoTHFGMmY5SGk4?oc=5",
    "source": "Yahoo! Finance Canada",
-   "published": "2026-12-24T04:36Z",
+   "published": "2026-12-24T04:59Z",
    "metals": [
     "gold"
    ],
    "topics": [],
    "tone": "neutral"
+  },
+  {
+   "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRVBmLXUtU2JDX0d0MHE1MGstQTFQSWpwWGF4RkdHVUpxQks2RW9WMDVLbV9na2xrenBfa2VZNmpuQUxtem5xOXV4dWFrSFpYTTR3N0RLZ1RoS1YtZTdMRlNwYmZqWF9Vd1JPcXpqWVFicjI5Z0VidVFidF9maVVpVGcyNFpPVjQ1ZzJPZXNjN0Y5enBfUUdzTml1S3F5OU9EZWNhUFdLQlg0R1U5V1g2TVNn?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-24T04:48Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates"
+   ],
+   "tone": "bearish"
   },
   {
    "title": "Gold holds near $3,620 as traders raise bets on January Fed hike",
@@ -16255,19 +17102,6 @@
    "tone": "neutral"
   },
   {
-   "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-   "source": "CNBC",
-   "published": "2026-12-24T04:29Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
    "title": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain From Her Lifetime Will Never Be Taxed",
    "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOeGk4aXJJM2NmQVNQSzI2cXBvTnhNWVVMQlZoQU1MUUt4dWU5aW8zdEhqRzQzSnJjUjN6X09IZHhfLWFVeHRyek9qTjY5SkNGRXhUTzJXcDNaZWpNNEc5elhDYlBlSVhXTUtCVlpKbEE0bnhpRmx6d2djTHZhR3pUWWQ3cnFHQkxrWmNkNHRXX0lkUmdvRnh2TXBQMzJnTFFoSHVJUVJGbHdRZEk2dmpzcVlSRFBxaTVHSW82amhNRjlnUjhaQ2VTUVhya2NIWmVOQ250QUtwdlVxWlVvdkJnbFROU0pGaEZTemR0VXhURFV5Vm92QnMwVlVDNk1vbTJYMUVNbS1DUlJRZTBrSlhVTko5b2RqNGRhNkE2WHVDc01SSU9UWTdVQ1VuTGZPVW52VTlKZWxYODVRUGs3QjhVNUhLb09SUG1mOWJtcWFZTEttSzkwTkpmbkJWOXEzMTNNT3Nj?oc=5",
    "source": "24/7 Wall St.",
@@ -16281,6 +17115,19 @@
    "tone": "bullish"
   },
   {
+   "title": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5",
+   "source": "The Business Times",
+   "published": "2026-12-24T04:13Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates"
+   ],
+   "tone": "neutral"
+  },
+  {
    "title": "Gold, Silver Prices Rebound: Yellow Metal Rates Jump By Nearly Rs 900, Silver Surges By Rs 1,500",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM2VYWjZxMFdTQzB2STU1ODRYa29rdmFqVnUxVF8zdUNJQlpyRWFLZHpMRldjY21hOGdDWkxLRElOdWROOUdxUkhCNEU4SThfV3FZMGlTbldLeFBEeUROSTE5QldQN256VWV3RUpRaU02XzRydF9EYl94MGVwSmcxNEVJbkxWSHJYTkRhVDRKVEQ4a2pJbUFFdUhDUDZsQnRkQlZSUzdMdW5SWE93X0RoX21HdjNDUHJsZlVCMllsUERkSzBaQTZtTng0WWlLNzRNd0Vj0gHbAUFVX3lxTE90b3RTSlFlbUw3ZExONUwzMUpZbF9qUlktajNKRkVYWnhLRDh0YWFRTDliSXR0X05ZcVgtVmhwX3NOYUZrdjkzb2JUMlVsUXdCaE9LaDM4UDVqUWtNb096RmFsNVRweVB1Qnk0SFJwRnhjb2hPRlk4UDktdUZraVdvZk1RTUJma2Z0Z0ZySFZOUnN6dEdNR0JsNjZIbjB0M0hLV3I0R212bWhvUXFNbWFsZTNlRDdiVVdLT0JGdHRBMWIwVlRGR19BVUhfWEdibVZXU2NORmhubjl1cw?oc=5",
    "source": "NDTV Profit",
@@ -16290,19 +17137,6 @@
     "silver"
    ],
    "topics": [],
-   "tone": "bullish"
-  },
-  {
-   "title": "Gold Price Forecast: Is A XAU/USD Bottom in Place as Banks Maintain Bullish 2027 Targets",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVI1SE1GMmxWd1NnakstU04yR2JfSlhUM2owMTdmc3JKR0ktTzZVYWN6Q2Qza1JvX0ZPcW0yRFVHOXpwaG1peFZUSWFuai1hTWJ5dGltLVhUU0RUM0NNX2FBMk83RW5pVlpBdUx3OWxvT1Z6RzVTbjJwUXBia3BaUUUtcExxWmc1WmtnUHVXRnpvc3FpQk9EQXBRS2Zxa2FwcmwxNW9JMUZYMlp4SktsZGtFeE1NbVoxNHRkX3JNWUx3TXhlUXBfaDFB?oc=5",
-   "source": "FXLeaders",
-   "published": "2026-12-24T04:07Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
    "tone": "bullish"
   },
   {
@@ -16329,6 +17163,29 @@
    "tone": "neutral"
   },
   {
+   "title": "Western Copper and Gold Corporation (WRN) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DNDZVQjJEd1Y3a0dvVVlieXB6bjAtQVNPYTU5bHpyOHFOQmNQLTZGRUVTR3pKZ2RPQ1ZweEFuTUtuZWl1UTM5Y2Q5c0E2Z3F6?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-24T03:49Z",
+   "metals": [
+    "gold",
+    "copper"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Price on 23 December 2026",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GQW1wVk1pVmx4dzlxdFMtM2MtQ1ctaGZ4cGl0TjRJa0M2eGpQYmVxN3FFMzVnTUp3d21VTXBNRVJBUHlIc0RHOGZKZ19iMzhSVklrNTVOV3VLRHNKTHc?oc=5",
+   "source": "Gold Price",
+   "published": "2026-12-24T03:33Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
    "title": "Gold Price Forecast: XAU/USD holds $3,600 amid thin trading on Christmas Eve",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcEk0WHdLczI4UGN6anRkUkRxRHF1MFRQenc1Q1RuVEJXYWxDeTk3U2J5STBUM0dSNEE2VEdOS0VGcHd3d0RZdVk5R2p6V21WV1lDV1JXQ1B1M2pERi1WRURhWldqRzBSX0tBZFFKRDlXX2ZXeU11cTF4R3pnLXlpRXowVWd6ZHdqV19JNy1lOVVhaEZfTEZpVzRDZEZyYkcxREdmY0xVTF91Y3ltMERvUEs2RENqd3JIZHdqamhn?oc=5",
    "source": "FXStreet",
@@ -16340,6 +17197,33 @@
     "bank research"
    ],
    "tone": "neutral"
+  },
+  {
+   "title": "Gold and silver price today, December 24: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other...",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMUQxMkVROEJNbjFnSzRQa2dsblBwM0NJTTFLRHIxT0J6bmJiODhDeEdvNl9Xdl91NzN3cHVSY0dKU1FabUtiaUswclg0UjBObVhyNlBwMjI1NEdROXh2ek9MY1RLdzdoZVlSMVptT1c0bGNVLUFXU01QLUJiQTlqSUpjV2lLRFg3TzdnS2daNjBXeUVjVURNRG5yUEdobGdmV09WRUxybnlTdGtzbkk2OXAxaTJfb3BRVlpuWWI5T2RwWlYtblpXMGFFU21rR0s0T2hKOVo4UTdlS2czRTF0QlVXQmgzY1loNDN2aWxvRlJsTzVLSVdWYWJIanFhaE8xakw4NUhSZS04Z9IBjwJBVV95cUxObGEzbHppUmQ0cm9MRnlDU1JtOElrZGdHUG1YVnpRcXJ1MW5qY1Rqa3Via0hOR2d6Ym5PM1M1WFhGSlU2amVJS2pLbW40Nmtac05zRE05bklubmVnNW9hSlFiekUxWXhZSEswdkphVEIzanozZXZIVGpTVENzbXk0b0c4X2FrMVF4TXZxZ1VUYTY5LWdGWjB1VjdNQ09qeEFuSWRMWERUQ0dSbF9vNm1aT1dnZnlKSXhxeWZWM2l0WXBOeU9LXy02ajEtV01QVzJzSElIRHZQSlN0NWVud1ZMalc3SjJNYko3RFNUVHU0UFlUQzhDNENWai10Ty1PLUp2UUlFZTVkbHo0RlBuUFVr?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "2026-12-24T03:15Z",
+   "metals": [
+    "gold",
+    "silver"
+   ],
+   "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Gold Price Forecast: Will 22-Carat Gold Fall to â‚¹90,000 Per Sovereign? US Interest Rates and China's Buying Strategy Under Focus,Gold Rate Today Chennai, Gold Price Forecast 2026, 22 Carat Gold Rate, Gold Price Fall, Gold Rate Prediction, Gold Price 9",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GUmk0dHRyT1N3dk1Wa1RmdF9FSGZFN29nMl9tUEpjNkpDZF9vVEtiUFpEM2p6alAxX0dXc2prYlV0cktlNTlxT2l1cFNZT1h3b2FGbFN4RnJOVnlLcDFrQ3J5NjF4TG96STdSY2lOZDNuZw?oc=5",
+   "source": "LiveChennai",
+   "published": "2026-12-24T02:59Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "Fed and rates",
+    "geopolitics",
+    "bank research"
+   ],
+   "tone": "bullish"
   },
   {
    "title": "High copper prices and high premiums curb purchases; overall trading is average [SMM South China spot copper]",
@@ -16406,6 +17290,20 @@
    "tone": "neutral"
   },
   {
+   "title": "Europe's Secondary Copper Supply Exceeds CRMA Targets, Industry Aims for Expansion Amid Rising Demand",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONl8waDBVNHBpb2hCMnpCVDJoUEVYWEMxVXQ0UTlIZW1LWTIxeGhwaVlkbHlNSjBWRC1BeGN3SkstQTkxRzRXNUp1NE51RDBCNWx5NU5aWmRkeGVtWGgwc2FQU2xpWmJBRlI2RjV0a28yeVpiRzNCMWFsdElRLVRBVW5acmFlM3ktVkgyeWJjeHVhR1VQOUNPdlQzMFJvZjJPMFN5eGFCRmNNZEVJc2VxMG05dWxVS0lkcy1yd0NJM19BOVJVczNRRTNldUhubVlBWHlzMDB0bnVJZGNHSjZfQnEtSVoyallaeUVVT1EzOU1FSE8yVF9QNkNFT2U1eEpQRUVsVQ?oc=5",
+   "source": "Shanghai Metals Market",
+   "published": "2026-12-24T01:50Z",
+   "metals": [
+    "copper"
+   ],
+   "topics": [
+    "mining",
+    "bank research"
+   ],
+   "tone": "bullish"
+  },
+  {
    "title": "Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzN3Y1RtdlYyVFBxYUZ5NlpNRnBLd0VQd0JxU01MSi1UM1FqVGNCVjBEN1EyVFhWQkIyWENGaHBrVjE3UVVDNTM1ZXlCWHRXb1pOZEF4eHE5ZnRpTGUxeHFJci1VcUtYZGlJNVhxQ2RnUkI3TFB0YlkydVp0Y05lc0FhSnFZTFdhTnVUTWlZTV9hd2U2WlRtQTN1V0FfVEdISHBQbA?oc=5",
    "source": "BusinessToday Malaysia",
@@ -16444,14 +17342,27 @@
    "tone": "bullish"
   },
   {
-   "title": "BOUGAINVILLE COPPER ORD (BOCOF) Stock Price and Data",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iNTNkV2hlRVc3bWRUTzY5ek9BM3UtbWNCdnRKZ3EzeFNxLXBqNkVBOWpWR1dLWEZjTTlEMnAtQ0QwT3FYQzlwdlpnZmRWb2J1QXF2aVBwWDdUT0dnYjUxT2RpaF9ZMTVxSlE?oc=5",
-   "source": "Business Insider",
-   "published": "2026-12-23T23:35Z",
+   "title": "Copper Futures",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VVFB1Skxock1LcWRmSUk2QmdkdXZubU5OQTExcTRQSWlYUzBwX3Y2aXdVaVZHTG03SlpHVGRqVlo0SzNqMDJNNl8wTDh0V1I3eDZwZVh2WXJGU1JwSmpWRA?oc=5",
+   "source": "CME Group",
+   "published": "2026-12-24T00:00Z",
    "metals": [
     "copper"
    ],
    "topics": [],
+   "tone": "neutral"
+  },
+  {
+   "title": "Why U.S.-China Chip Tensions Are Weighing on Silver Prices",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbjNNanM3NWc3VWxuSWhQeGo4RElOcjNJTDBpR1MyV1lMUy1PVkR5UUUwc2NTaVJiQnFuM0ZCbDRlZG1GMndZaHFoTHp4RWV1b3g5MWZhM1JSYUN2UDVJSFRpSE1nWFp4Y1RGdFU1ZkJsYTNHejJwNkVMVFozMDEyclhEcDZ5MFl0eE04SVFPRXZCclNYUmNQUU5XbFc?oc=5",
+   "source": "www.stonex.com",
+   "published": "2026-12-23T23:42Z",
+   "metals": [
+    "silver"
+   ],
+   "topics": [
+    "geopolitics"
+   ],
    "tone": "neutral"
   },
   {
@@ -16479,6 +17390,19 @@
    "tone": "neutral"
   },
   {
+   "title": "Brightstar clears way for January gold mining start",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUVmb0Q5ZG00Wi1wY3B3QTRZeTh0LVQ0WjV4RW5COGlYdFNYNmZlZUZhM1pIZXRIMmprR0pEc2FDR3FQeHFtMy0tWmZkc1B1ME5tZkZZbHFnZjBWckRCZTRVWUxJTng0RE8yYk1VZU1HU3dWOW9ES0M1STA2aURkTQ?oc=5",
+   "source": "Mining.com",
+   "published": "2026-12-23T21:34Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
+  },
+  {
    "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
    "source": "Bloomberg.com",
@@ -16503,16 +17427,14 @@
    "tone": "neutral"
   },
   {
-   "title": "A Few Cheap Gold Miners For 2027",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JMUlvMVl3ajM5ekRtWmRFUllyU2Q3ZW9WdEhjRWlpcUNQYkhWRGIweTZvTHNvNzZwTnlZ?oc=5",
-   "source": "Howl.link",
-   "published": "2026-12-23T20:59Z",
+   "title": "Silver Price Today on December 23, 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1VCdzE3M0F5SjRyQWdNY3k2Q1NGNGhXaHpROGdwM3pyc0tmS1hOVWxUS0lZT2NMR1dTUjJsT2dzRkVaRXlDVEx3UWhmbjdnNGdVdHBTWGY1RHFNUjV0ZlRHbHVpNHZ3V2ZOZWd0eDdwUVRNMUdKU2pHNHRkT1c3ZFhtYWJXcmk0QXFEMmN5WWJJUkh1ajFfR2YtM05oR2lEaGhBWlJ3?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-23T21:04Z",
    "metals": [
-    "gold"
+    "silver"
    ],
-   "topics": [
-    "mining"
-   ],
+   "topics": [],
    "tone": "neutral"
   },
   {
@@ -16530,7 +17452,7 @@
    "tone": "bullish"
   },
   {
-   "title": "U.S. Mint Bullion Sales: How to Read Silver Eagle Data",
+   "title": "How to Read U.S. Mint Bullion Sales: What Silver Eagle Numbers Actually Measure",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlduTktDeXRRRUtXUkpEQW9lRS04UkNVT3hCQmZwZ1NtTHlSTVVZVzdIMHFoZHZfYjUxNHF0bE1tUklSWmpsSkVJb0xoSm41QnBBdDhxOEJTR0kzcElIbnJ5Umg1LU1KOXBhNnN6ZTZWeGppU0dKakZOY2V5MURlaHlSYTZlZw?oc=5",
    "source": "GoldSilver",
    "published": "2026-12-23T20:32Z",
@@ -16540,19 +17462,6 @@
    ],
    "topics": [],
    "tone": "neutral"
-  },
-  {
-   "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-23T20:05Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
   },
   {
    "title": "3 Forces Could Lift Gold in 2027, but 3 Hurdles Come First",
@@ -16589,6 +17498,20 @@
    "tone": "bullish"
   },
   {
+   "title": "VanEck Vectors Junior Gold Miners ETF (GDXJ) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xTllGVVVwc2VRT3FWd1JXMUdmbWlqclhNRWdaV2ZZa2MyS1JpTXk4Vk1YTmRLbHNVazJsOElMYmlEM05rbEVJWS1OYzQyVHZDU0E?oc=5",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-23T19:07Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "ETFs",
+    "mining"
+   ],
+   "tone": "neutral"
+  },
+  {
    "title": "Galiano Gold: Higher Production, But Less Upside (NYSE:GAU)",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXpVWWFMa0VWQ3VoZmNEZktMYVZRRDVWekI0ZzgxU2NyekYzZ3lmQ3E1MjR1aFcwX0VIRVh4RER3Wm5LWUk4Q0MtS3pCY2RqUzJVc1RGMWlXTkJkeXVTVmh5WnBmRXMtVlpKVVRpZUxrMnRWWGxBMks2S25hYkNablR0OGVtUFg0blFjcUdDS3E?oc=5",
    "source": "Seeking Alpha",
@@ -16602,24 +17525,12 @@
    "tone": "bullish"
   },
   {
-   "title": "AHMAD FX Announces Its Gold-Market Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHRyUkxHRXZ0bXk2LXItYkR6OFRTeXY4QkpqY2M0WlZpXzRidTNSdEJuN1RVUlVzQWt3TzJLQzJUa2kyN0lJTUtaWkhGN0lRVzM3emctcGdqdHlvSEMzeHllVHBaS2E1b2FPNDBFeVp0YzI3c1hIRnpoTEZ5YXEycnUtRmI3dUZOc0NfRjY5ZmlQempPYVphZHpKQm1wUnB5aHc?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T18:53Z",
+   "title": "1911 Gold Corporation (AUMB.V) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rSFJHUjlFVC00Y0dKQWtqSzNNM2gxVmlSTXRyYmQ1U0I2aDFSR3AtdU9nbUJ3VWJlNTVjMllTQ3AxOHBtbEtXejA2R2FidUhIS3hDaQ?oc=5",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-23T18:47Z",
    "metals": [
     "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Western Copper and Gold Corporation (WRN.TO) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1od21HT3lHTnN4VVd2bm5LT3JQZXNYNFdORnk2Sl94NWV4clZHOGlCdjVxSkhZVlVxSUNzbkRuVUxiRW5NUzM2cy1RWHFyUy1OM3hmdg?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T18:50Z",
-   "metals": [
-    "gold",
-    "copper"
    ],
    "topics": [],
    "tone": "neutral"
@@ -16651,6 +17562,19 @@
    "tone": "bullish"
   },
   {
+   "title": "Visible Gold Mines Inc. (VGD.V) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WSTdUTnMxcWNhbDNCWWlPT21XQ0ZBOTNqQWd3dTY4M2VHTVU4MjF1d1dKM3BKTlhpSDV0VWN3NEZwU05ObjAtSGt0SzRLSWdmSHFN?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-23T18:03Z",
+   "metals": [
+    "gold"
+   ],
+   "topics": [
+    "mining"
+   ],
+   "tone": "neutral"
+  },
+  {
    "title": "Gunnison Copper tops Johnson Camp’s nameplate rate by 12%",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTDZYNDktWll5dTBJTjl0MHBGb29LWEc3c09iSE9GOEFIUnJ6R1B4MU5lSFNMZEEzSzJGc1ZnYkJCQTBpeFhUWXNLWWJndDgyUjlHR09YM2xXamJReUNSLVpWVzZETlFQZkxoQ3EzaVZkXzhBVDJRcVF2MkhZcS0xd1ZUZWw?oc=5",
    "source": "Mining.com.au",
@@ -16659,947 +17583,6 @@
     "copper"
    ],
    "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver Price Forecast: Bearish technical setup keeps downside risks intact",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGhOdHZFUXh5Y1pLUlRiRzRvQWZNV3Vmdy1ITXFKSmVHRVAwRmdtWEpLclpDVVZUeElENXp2Q1dPV1dIVVpQSlZhTkp2Y1hIMmtHTkktbmt5N2dsZThEdDF4QUc5c3VFd19mWUQwNnFjYnVBd19CVEQzc0gtZWZIdTNhSGNjX0F5d0Z5Z3dVTVVTZElRRGk2V1VUUDVnWlpydjlZczJVMElRbTNVQk5DaDA1Q3hKbEk?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-23T17:09Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End?",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONWlfbUZvVlpvZGdwM1RXbzBkTnZGYW1VRm1nV1VnT2JqWEdMbHIxRU9fQm9NSUZDaUQwX3dERUJySS1Sb2xyd2tlOHlXWk1mOGl1X1hYQ19JODNkTVJINjdLeWxMNVhCalF4cWhna2dvX2RkcnBOUzhHQXZUMDJJLU1LZjhTLWVrSFMzYng5azU2NWtmczVzSFJoZkV1dWFBbHYteXlCOA?oc=5",
-   "source": "Forex.com",
-   "published": "2026-12-23T16:38Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Western Copper and Gold Corporation (WRN) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DNDZVQjJEd1Y3a0dvVVlieXB6bjAtQVNPYTU5bHpyOHFOQmNQLTZGRUVTR3pKZ2RPQ1ZweEFuTUtuZWl1UTM5Y2Q5c0E2Z3F6?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T15:45Z",
-   "metals": [
-    "gold",
-    "copper"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Price Slides to Three-Week Low as Dollar Strength and Fed Bets Weigh",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2NBYWg1NlNiYUhVcTRFcnpHZ1hFLW9vbVBHc21Xb3ZzbXIzTThodlhlRDZwR01JUlhLVVp0OW9KelJIUTVqdklMS3FEbUhsWFJFZFAwWnlwZmNnb0UxcnUwdmZVSGQ1bmdZRTgtYlUySGR2dTkyWWIyWnh2c0thc19TeTQ3V05IUmF4RXIxYU0weDdER0JPX2ZSTkZyV3RPUHZmLTVYZXZaaDFPblBZ?oc=5",
-   "source": "CoinCodex",
-   "published": "2026-12-23T15:39Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gunnison Copper sets 2027 Arizona development targets",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVhOdmRaVldRZGwzRDJteDhtWHNwcHFHZVJOanQxcE4wRnlZNjRDN2JtX2g5SE9uS1VKUVBwMUg0dTRtb2JwVGtROU96UDRVMkpNNFJZVmtIa2c3YmFPenQtMlRQLXlHMkZOSDM5N0IwMkpHOHFyVGdyc2tOMUlPc3dCRQ?oc=5",
-   "source": "Mining.com",
-   "published": "2026-12-23T15:39Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "ETFs to Benefit as AI Boom & Energy Transition Fuel Copper Demand",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckJ4aDZWZFd4SW10U0ticjdfbXpueGRlUV9nTlNBdTlDNXhkUUpGNWxqSkJ6MWlvdkt3cTZ2VmhTWm9mOV9oT0plWDVrVW5JdzRnT0kzVG5yemVaYWltLVhBa1Y0eWVpYXFIMDZ0Ny1BNUVpV3FzVzNfZGNxMWU3OWVrRWFVazBIU28tMjJUSjBoelQ0WnpkTmVuZ0VmY2M3Qmx5LWxoaHVqaDA1YzIxWXFKWW1Bb0VVTnVz?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-23T15:31Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [
-    "ETFs"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Nevada King extends gold mineralization at Atlanta",
-   "url": "https://www.mining.com/nevada-king-extends-gold-mineralization-at-atlanta/",
-   "source": "Mining.com",
-   "published": "2026-12-23T15:30Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Why Copper Could Be 2027’s Best-Performing Commodity",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbGlONVY5TEFhTGZFdzAtc3FYTkRldnV3SHpiQ2JmRldKNnZDVWZadFkyOWJEUHg4SlNYOUtObFJ1MndyNzl5dUhSN21WLUp2VTRPdTY4Ni1vTUhvaE9xUWItQUtBdmQyQ1ZuTmZSVDVtOW9zYVpaU2t2aUJWcWZ4T29qN3NKRGZ6OER0WFJRRXJMbHJ0bGdMNzNUbWhvUlpka2RydG5HWHhzVlVOamszUU5ZRFhjcmhveFQ1SFN1eDZKV05vTUJvM0hJcEZlOEFUdncw?oc=5",
-   "source": "The Globe and Mail",
-   "published": "2026-12-23T15:29Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "McEwen opens Stock Mine, targets tripling gold production",
-   "url": "https://www.mining.com/mcewen-opens-stock-mine-targets-tripling-gold-production/",
-   "source": "Mining.com",
-   "published": "2026-12-23T15:20Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining",
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
-   "source": "Kitco",
-   "published": "2026-12-23T15:00Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold price drops as US data bolsters case for Fed rate hikes",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckJVSWpxTnIwTTZpdy1zSTdvUXFhVGtlaE82aTk4UFdyN1lfYXdOWllYZmo3Nm4zSi1MbFRUcnFSMmV6YnFkUDV6ZGxqVEtfbk5VUVZ5bFo5Y2VZQ3ZJTGpyeUJYbGZVOXJLbkVGUzk3eVk1VS1JNzkzRVFJTmNJeGRLd0NiNGFmU0JlekVnOXRFUQ?oc=5",
-   "source": "Mining.com",
-   "published": "2026-12-23T15:00Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Silver Prices Today: What Investors Need to Know About Silver’s Latest Move",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZU4zMlJLVUJlMDNOWDZDOVVraEJCNUFva0Qyb09ucnRmVXVwdndadlRhRlBVTWtCRHV5eV9qVWxmWU51cTRGZWh2c21id24wMjVPNlhaNkNxS2F4MmdEOFU2OHhURHQ4dzVmTDUybDVaT3oxTUhMNTNLaTdKMWhiSXhROFJQV3hRNE5FRTljRGhwc3NJMG5VYnpRYlFjbV82VUVPZnlzOA?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T15:00Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver Could Beat Gold In 2027, But Brace For Bigger Swings. Check Price Forecast",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWUyeFd2ZTdKZGNRblRSOTR0dnFOeVNFMktzUjEwNlV6VEJuZ0wzYTc1NEh5cFRtQ0RsLWpRVkNSTXJ4RlRZdmI3SGViel9pWjlfb0lpUFpKX0M4QmtUQ3RJOEU3amdTTkNlRG1xclVsU3U3YVFVZUU2cnd0LWlIN3lRaDRHZU0tTkZSV1lqVTRSVlloM0pDaW0xN3FYbWxNNmx4RnhpNURQUGNBZWtLVEl6dlBCTTdiUzNFQm82MDfSAcgBQVVfeXFMTU0xQXFPdUI0MmFSTVlkWk9XR1VnQnJtYzA1RU1jSkRlb0FCTV9wWG9xdmFlWnRmSDBnbnA2NC1ndWdDX0lEVWJWOTdUWHBxcjd2OVd5YmxwZDJSenZWWW1hTUVNa1o2VTJJamdzMjhsWC15Snh2TFlveTNWZHJDalRSTnYtYTJxQnhJcUZScnVXSVNJWm02OUp1ZS1SXzRiR2pIX3dVQ3lzZFd1ODVsNDdoY0dJQmI3VFNqd1hoUlVkMjhBbTczdko?oc=5",
-   "source": "NDTV Profit",
-   "published": "2026-12-23T14:53Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Investors Face an Unexpected Inflation Twist",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3N5azB4RWxtMGhOVi1ROGhfVFRLWnhoSGJreVRZWTUzRGV4WV9EWEdyNElJTEp6VWl4MFNGWEJGUXN5OUVQTXdudzUtTVlDZjdmZjhrVWhHeVphZFE5cTg0UXN6RXVrLTZoYmd0Uk1xV0M4Q1diT3FJb0JkcEcxUllhU21JQlVscDRxUmxpRVRzLU5VdEY4NjBXaVZ6N21KN3BPakRNOVBaYW02LXc?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-23T14:21Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold price prediction: Can bullion hit USD 5,000-mark? Read experts projections here",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS2RpTU1DMnVVcGp6dERLeHNINnpHc3g0ZnlKUUxqSEMxZFdqazlKVU0teUlmZmpuNUpyMlR6bkUtTnc4aVRvNk1WOC1sR2R2V2cxMUNUbDFBc0lTYWhkMjZ0ZWt0UmRJZ2xJUVhPS1BBa0dESXpaNndub2JudEdvckFfbnNrYXNxbEx3Q0xCc0JkcDVEbkI2QzIycEVBNS1wMjl2OS00SWhEajI5aktNVXlPNDhpN19fUnJzNndwenZtOVVIMVVSTzhWOS1ReWRVa0NlX0xlSWgyeEkzdEdvcUJsMkfSAeoBQVVfeXFMT1N0VHZkQVlUMHpic25teENEOEh3cjNnVUdXbFRyMVRucE9zUzU4TEtRV01zajVndGJ1VnJ2NWc1T2I4djNWWG1wZFpJVUJuMl9oTmxtREhOcXpHbm4yaXF1MklPZWgwVmV1dkRYWGh6OTdKdmIxcEdKNVlheWhrS3Y0UHk5S3RKRXRmbzNmZnY1TWNhbjhNbW8tRG9BV1VDRGZkTXhwTXZmV3d4ODduVkFEdWNTWEpUOTJiVTlpMmVhbnUxS0dnRXB3LTJqZHJZLTJxd3ctTWlEWWVSTWktV0ZyYm92a2FqZTBB?oc=5",
-   "source": "The Economic Times",
-   "published": "2026-12-23T14:17Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver Falls Toward $40; Mexico Mine Output Drops 4.1%",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVlZ2pWWjdveF9yOC1WTVN0ZnhJZkdrdGYyQVBmcXV4S3Z3Z2ZBUWIxam5DWk9OVEtPaEd0ZWpsTDBrdXhpd2FDeFRYUEZnb1ZqVWZRVXdiTklGV2JmV1JBYVdJYTNuYjhrTlVYcGVTUlZxRkcyT2VWSE1fQmZMOElDVGQzVGVGSWVDTno2MGYwSUN1enl6NnBIT2ZDTHVfZDFsMg?oc=5",
-   "source": "FXEmpire",
-   "published": "2026-12-23T14:16Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold Faces Early 2027 Fed Rate Pressure Before Wall Street Banks like UBS and Société Générale See a $5,000 Rebound",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN1Zfblp0ZVBhdk9acjZtMklnSVp4SE43TUJ5bExjWS1LQXRCQWN3dkxkcjlKNTk3Q3FfUVFtcWMtbmc3Rkpyc3VVVC1RQVA5NlJBajdRYlg1OEJabDkzNVM4dEM2YUw0N1R0eU9yMEJnbHIzM1c4aVdtdVRieWhITTVhQVhGeVg5SkV0NzlYNXFKLTJQOElPVzk3TUY1b01KNTZkd0dPMFhYVWhzTDZqbjMzSGc5eFZJTjQ2NTJBQzJQOXV2TTZBdUd3eG1lTE9yUThPUmctLXA5cFE?oc=5",
-   "source": "TipRanks",
-   "published": "2026-12-23T14:14Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates",
-    "bank research"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "U.S. Inflation Slowed in November. What Should Gold and Silver Owners Watch?",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNei1EQV9xb0dxX3NKRG1jWWl6LUxQQlczUkFCRWxrdFR5ZHMzQXBPOWk4aVY5d05lUXJ0Y1pFZzNEWUJ3U0JTQnBpZEtYWlV6dzNUeU9VQ3kwemdFdGxBcEQybDdIb0E2d1dUU2VUbVp6SE15NjRLdlZGT3dWdXN5VGxkNm5OUQ?oc=5",
-   "source": "GoldSilver",
-   "published": "2026-12-23T14:13Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
-   "source": "FXStreet",
-   "published": "2026-12-23T14:10Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Current price of gold as of December 23, 2026",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84NHdSUnpnY1ppOHVkVThMdTlSei14eTRkYU42a1JsX2JIc0dCanhPdjhyUG5CM2VyQ253b1hkclRPX25RVldFS2k1emV6VTFpMzV6dWREWDU1WmV3bmpCcG5EY3E1YWhfeG0waXJR?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-23T14:08Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGVhQW5yYjhmdUZ0cE14SVM5MWt2ZUFOQ2R5VGVJSW9uQzNySzR3SjBZbE81ZHFGMzVScjRiZ2JFX1dIa2JCeDBTMktMMzFOamVZa0NJczdDajVBTklDT1JxQ1hzc3pza3V0NDZ1YTJ1WU5rZlRGS1owSzdWTk1WdzFyMGxaZlE5WXgxUXdIb1g3NmFELTFUUGF5T2pid01xVVlBWmhDMkFKRkxUenBKdk53LW9YampD?oc=5",
-   "source": "Kitco",
-   "published": "2026-12-23T14:08Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "My Christmas gold price analysis for swing traders: Why $3,631 could be the turning point (video)",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUlMbFhSLUswemdUSzZuTl9jVEpIYy1yYk5YaDl2MW1oYXJQeHdjX1h5MUVRTGRScFhEUnVNWERVVktqQnUwNXBZdGhIQWZqOVZjTm9qTVdQcy1aazJibFJicFhSYVoxalBIbnE2Q3RXUGZxRmZMOTNET192V3VCeF9sR19jVVZQUURQcTdtYnNGRWEtcHVwY3FyLW5MQ19uOS1vblRmT3RBUXRZOUhpUlhQQTlkNkpXeW1YWmdmci1iSUNYQ3VPWW5kTzNidDg?oc=5",
-   "source": "investingLive",
-   "published": "2026-12-23T14:06Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDAtMndvSkVBNk1TcUQta1FiZ0luQUpLOWwtLUhEbmpvd3Z4UE11NmtCZ2NZY1VVQktkUmRKT1FkT0tfeVVWbUNSQ1JzQnF2bGVyZWtPdkNVU2hJV3N4dVBfbnZYOC1EeGxmZWloajlPcWlWZlRHdGNuZ3ZjOXlfbkhGQi1nMzkzd2htdkRxRzB2NUVxNHc2NDQzeUdMcXBPdGl6SjBmcWFxS1U?oc=5",
-   "source": "www.stonex.com",
-   "published": "2026-12-23T14:06Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Rises on Dec 23 Ahead of US Inflation Data",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RS25xTWRDWm9MUGhDS3dHS3JuQjFxcjkzMmtBTGtTOUZCQTVZalB3UlVuMWJoRjUwb0R3S09jUElGZElNbm9PaERodFkteW4zWWtYblNQTEdsbWdyMGZNYXJjVnE?oc=5",
-   "source": "Limapagi",
-   "published": "2026-12-23T13:58Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Gold Gains on December 23 as Oil Eases Before US Inflation Data",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dTM0MXF5TmxfdFE1YnJPMXB2bXdJMUxZdEF6WmlXRWVqOFBIbVN4c0NETHdBUHdaVllwMjhKdWdHTE5QQWl5R2ZyTVJzdllqTzNrbEFGNlI2RkgtRkRfVg?oc=5",
-   "source": "Peradaban.id",
-   "published": "2026-12-23T13:54Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Gold Holds Near 3600 as Traders Await PCE Data Dec 22",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GaVlpbkhvZU1weDdPVnJyVE1vcDVQbXkzaUdpTk5Qc0dTQnZ2ZGJQV2kweVdUb3hIdlZacGZueVNPanZLRm5NR2ZtR3FsN3ZMa2ZZc0VNNm54NXVfQUdySEtoQmRUdw?oc=5",
-   "source": "cwibc.co.id",
-   "published": "2026-12-23T13:52Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Price Today $3,599: Flat After Core PCE Hits 3.4%",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZG1UeVRfQ0V6dy1ydXlwU2hwUGFzcE9Lb19menJDQlZiMWQtTUV6bTczTEdDa3NRUXhCVUZJVkJPQ21OX3liaFBQc3Y5MnE1cW9vb21GRFZvTWZvQUVDeXRrY296cjdBcUk3RXpib2RGbDlDVERNUWlveUZvLTRjT1VlTjkyQlFkS1RPZGdLcDRXZmhQb1p0cEpPbFFXYjFIZzAxMGZYRnlLeUxzelIzenZLUXY?oc=5",
-   "source": "FinanceFeeds",
-   "published": "2026-12-23T13:38Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Australia Sold 36 Tonnes of Gold. Why U.S. Treasuries Matter",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOXVzc0RSLS1OX3BPa2VQNFBJLWV2OEZfdGR5V0QtT1FqMFF3Y1d6R1VEOVVwWHRoNnJRRkRMcHJ1SlNwNU0zNE9ETjJ4SUw4YTBfWi1fZzJ1bmNxTGhfdjhsdW9lMHEtTEtFMmNjQkxmX2JUOHpIZDFVWHdfRU84STUxTWlMWkliNHhCMlozSm4?oc=5",
-   "source": "GoldSilver",
-   "published": "2026-12-23T13:32Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRHRzWUhqbkpKY3dKRUQwUjVyY3hxUmI2N1h1d0V3LXdhR09RdlZ3V0lTamZUTGtzVmRIMHUxZXYxTmIyVUpNSzNVeTY1S2J2d2tadWIwQlJSbnZBenE2M2k1LU5uY0kxSV93N0pqOUg1bFdPQzBYTHMyTWR3UFVRZ2hiTXZTRXd0OHlXR2RNRXZhQTJlWEtBNGg2YXN6Nm9fZWRDVE8wLTVrRFJGV3RxSTRB?oc=5",
-   "source": "Kitco",
-   "published": "2026-12-23T13:31Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold Prices Edge Higher as Weak U.S. Jobs Data Eases Federal Reserve Rate Hike Concerns",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IcUEwQnAyQzNKM19aY0RsUUowbWM3T0JLMFQzYVNaeFVaSzBnYnhVMmV3T3NGX09LUWpqSjJHdllHZzhlcE5fMzAtRmpXRkNTeENyXy1abWZFbGZGRFlHM1VwbU9DVm5TY19aV2FNeWlFUQ?oc=5",
-   "source": "LiveChennai",
-   "published": "2026-12-23T13:26Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Daily Gold Trading Report - Wednesday, December 23, 2026",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLWxORFZwZFlPdDhvdVRDQS1NYnpUd1BUX05jWkpWZ3dGdU5aamtROWdsV1RSSnJkemN6NE5xcXI2RVVnZkJGVXgxMTJsNUdVd3RHTW1BRFRwMHBpX0FxNnlKZVhMMC01blFhd2wyVnZ0NlZGUUxncUtkT3RrdkE5RzBvOWRSbk9OZG16dnlnTDZYaGU3VWkyRG5Eb0k0R3k3c1lWZGhDd3B2aUNBTlE?oc=5",
-   "source": "Investorideas.com",
-   "published": "2026-12-23T13:20Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver price forecast: U.S. inflation data could put $41.20 support at risk",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb3JlZHI3TUY0X3NEaWdoUkxtcXhRc014dnBQT3h1N0pQTVpzaHhnbUxsaDc5UEx1c09xMU1SUXJJT1doXzFCQm91YmU1LS1oY3M1RTZiSENBOEZLYkpVeHF6bzZybnF2UXBiWGpIbk9HTV9wOFlTcHFNQnZKVlg0OUlBY0ZhRmpuODdrTkdEV1M4aGhfR3oyVXJpZGc?oc=5",
-   "source": "Traders Union",
-   "published": "2026-12-23T13:17Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [
-    "Fed and rates",
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Price Prediction 2027 in India: Big Forecast By Switzerland Bank",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUHpkUWZEUG45djZCVGpNNTVrak5lRjhVRkF6N0pMNmtsYnUtbUZRVGRiMmJxMnl0YUtYdklSMGlPQ0Fic252OGZCR1RCZ2hkdWdqR1Fja2RTeElDTTd4X3VFdXd1a21CZGZuR3ZSc1JPWDBFSklJdUFYeUhkSUc3a1hiWEhKdEtPOU4tbFY5cEJSTmpsc2ppS0Y3SEN5QkF1VmJQUXctYmhTdm9yV0REQ3NlQmNGVVIwbTkyZA?oc=5",
-   "source": "Livemint",
-   "published": "2026-12-23T13:16Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research",
-    "demand"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold and Palladium Face Critical Tests as Bears Press On",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR2NtRl9EaVpTVXltb0tqX3Rfc1FXeU05Z3pJWGtjWnh0ZkV6VGI0U3VOYXVka0ZfRHB1eFBxZWJCdU16eVNzVGktVjNIUEswb21zRndPVUs4cDJSdy0xRjA1aTdqRzVuME1SbFk0VFU1MVRFTm5GZHh3cm9DMmZiS0c0ZFltd1hXcU0wSV95Q19QWE02YUs4SE15QU5zR2ZWRWVobEJCLVdZQ1VJWWtuRGh1UQ?oc=5",
-   "source": "Investorideas.com",
-   "published": "2026-12-23T13:15Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Prices Face 2026 Losses as Analysts Forecast 2027 Recovery",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWdXQ5bDBqcnpEWXBQdDN1bGY5ak82THp4eHo0ckt2N0hxTjlYYUJLRDJLYThRZkFDMlZ0aEdmSmJ1TVVLQW1wbXgyTEZselJRaTJpZzV4MDc2eml4NDk0Wmc4Q2swbVE?oc=5",
-   "source": "cwibc.co.id",
-   "published": "2026-12-23T12:59Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold Rose Up To 21% After Fed Stopped Hiking In 3 Of The Last 4 Cycles. Will 2027 Repeat?",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZDRKeHZjV2VVUk16S21HMTNIaXRkSFdHa0VBb3FDVWo2NFBsZnp5VkxEQzU0dHVQem1TdEhHa3B6c0FGdFNZQVdGNlgxaUhORmk3dEdWalJzcUxvc0E2dUM4ODFfeVg0NUEzdWRWVFl1cTBhbC1lXzZZcmRQVV9fVXJLcjVVNlpMb01kVGxlMlVMUEdvY09iY0Q3enJuWFYwb2VFeGJuUHVBdkR6TTN6Ry10a25hMEk4cVJCa0dJRmo4TGNIRXVZdTV2UVFSVknSAdcBQVVfeXFMTTBGVDZvaXlWeWFzZk1HUmNGOW4tbGtjak1rc0FLcG1zUEVwOWNTWFIzaTJ4VFVCZGZ1YmtPZUxSVnM4M2k3Xy1RdE5lUGdMTGdhenhwOVFPYzU1LUtVa1hPS1cyMkNOSmNlcDVfbmdZWWVzTGNkWFBaV2VxTmV5QTFZTzVCQkdOV1VGcFRSZEoxemZCX2pTUWRHaTJsY3VhejRDR3JzbGRsdEZCQzZBX3QyTHdWdHJjdTZSbDMwanBTdjJobzRmdkdrS3NwUGxvbEN5d1lQMEE?oc=5",
-   "source": "NDTV Profit",
-   "published": "2026-12-23T12:54Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Strategists Forecast Gold Recovery in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tYkptRm1ORzc2NkZkX09KNVVoRkM1Y0VwM3lpT0o2WjM2NTNPU1EtY0lGVTJxZWYwU05BNmxZWjh6TWhRbFhVb3EzcXVvbXFZQTNyNHNNak5ETk9LLWxvRA?oc=5",
-   "source": "Limapagi",
-   "published": "2026-12-23T12:45Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "12 Bank Gold Schemes Worldwide; Buying Starts at 0.01 Gram",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbGVPR2VIN2hNZlZpOExMY2xzQ1J3U2diTnh6TU9mMkNmbjhhZWxRelFnZ0FJQ1RxZm5GN013N19tRnh5RlVacWpkVUpwUHBBNDUzZHQ5eGsyQ2pjYlZ2VlluREVrbW0zbGhuLXJXSkZMX3dVMnJhS3pDZXVNVlA1VWhKSTg1QjZFZ3UxazN5b0o?oc=5",
-   "source": "Sada Elbalad English",
-   "published": "2026-12-23T12:42Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "bullish"
-  },
-  {
-   "title": "Gold Prices Fall in 2026 as Analysts Forecast 2027 Recovery",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPLUNwLS1NVnZYSmFSbGFsT2owZ2JSZ3BXTHFWNjM3eW1qem9RSS1SV1JEajNZbFhZV2h6bDdVOVlOMDRtWmZ2N0pKdUtEVkdhdTFZMjRrelZyU0l4dFcxNXFvcWc2OC00Rlp1QXRTNkc1S0E?oc=5",
-   "source": "BeritaJejaring.co.id",
-   "published": "2026-12-23T12:40Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver price today, Wednesday, December 23, 2026: Silver slides 39.5% since last year",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQb0pMSTJXQUVTdkhabm5KUlFNUkxMVGN1SUIwUEZoN3B1RjJjdVlWQnhVMTczcG80SWpIRHBaVXFKbFp3RldRc0hxel8zQTZVV0NncnoyUXJUcmJvMFo3ME5iVFRHajV5NmlxdVJkREw0MmFSTndRckhPT01YREtEU3pabzR4c1h2NFRPTWFzQlFFbjRjTXV4c1FHMzg2ai01a1JOMmlxVmVwNGhQaGVISjZkUElidWY5M3FlS1o4enlqNnpTODhWRnl5X2FGNjQ0ajdfMjVjbWRSQ0ZkOVJMcGFiLVhPdk9GWl9B?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T12:37Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "Brightstar clears way for January gold mining start",
-   "url": "https://www.mining.com/brightstar-clears-way-for-january-gold-mining-start/",
-   "source": "Mining.com",
-   "published": "2026-12-23T12:34Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Eldorado Gold Corporation (ELD.TO) Stock Price, News, Quote & History",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zWVVVdkZSQllqZGZ1V3g4LXpNN2toMU12SVhIa1QyclpZX3VucFZUZ0gxTGxPdmlmTUdQVHJubVBaZVJDN3lpSGstOUU1NHVxZ2ZrVg?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T12:26Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold price today, Wednesday, December 23, 2026: Gold experts weigh in on next year after a disappointing 2026",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPWGVtZTlKdWl4V1FPTWd5bURSOGZRS3lRMXBPVGZYd0IyOGQ1d3ZkOFFxbGw3Y1ZYOC0zUjJpRVZ0MVlHSHJXY1ZRZ01LaHpxVVRSMEVONDFZSk90NkhORlRmTmttTzdOaFdzYmxXVmlLZDMxQW1BRUlEMlNFbzAtV0xrNUxLSm5ZendvVzVYdDdhek9KMDY2SjRpck5teGlUWHRBTUVHM0Rzb2lhdkhkaWhodkVXYU1GWnR1TlhTOEVrNE9aV3RPZFV2TnM5bGVIWHNZTzNVYzVLVld5R00tM2puRWZmcS1ldFExcEcwRlFWU200akFVR29YRVBxT0xjb190SlhFVkV4dkZ1MlE?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-23T12:25Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Current price of silver as of Wednesday, Dec. 23, 2026",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wbk9NMDV6NG5HbmRjQ0dnZjJUa0VaV3BFTG04X2pmMnh6bzk2R2Z0WE1WRTl2NjlvR3hsUnQtZzVzWkJYR2JieUo0S0MyVTZkMEJScUZtcUlqajFEeHJGcHB3SnJHODhlUWg5Qm1uajU?oc=5",
-   "source": "Fortune",
-   "published": "2026-12-23T12:15Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Price Forecast: Gold Struggles as Dow Jones Nears 50,000",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2Y5bEc2NUJtZm9PQm8xbEp2NjRmeVpaenZEVnBsMWtyQnZHcllrY1F1RXhDVjZYRmlfempIUnY4Q2Y3NnBvV2xUaDNzdkRVdlVEX3hQOXM2MTZBZFI2WnFxSml4MG5uU2Vudi0xbk5YUHN0RWNnZUNQeW1FOVlpZy1XWmNuT0pZTHh0S0MwdzNzNnNmeV9HSFo3SmxTVWt4VG5zcXNNMjI2R1hRYnJV?oc=5",
-   "source": "FXEmpire",
-   "published": "2026-12-23T12:05Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Adyton Reports Start of Pilot Mining at Wapolu Gold Mine",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUVaa1o2c1B5dmdVOVA4RDdjUTZNTmtLWDUwcEJObFJhY2pyOXVXaWkweUtJa0xmWF82dEVZSEZFX0VMVlQ5NFliZU1wcEwxWFVSSlVLZ1FzMzNiUk9xTXQ0eTJFZ1lrMFhOWlB6NG5VanpzbkhFaFRMMUFZZVF6WUEzamhqUGZSVnAxNnI4YWh1MS1ORzdxOXNZMXpkaXlVd0RFWVdzMXlYZjloTmRDLWhpSk4wWlJwOUUxXzBn?oc=5",
-   "source": "StockTitan",
-   "published": "2026-12-23T12:00Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Climate risks could cut Chile copper projects value by 58%",
-   "url": "https://www.mining.com/climate-risks-could-cut-chile-copper-project-value-by-58/",
-   "source": "Mining.com",
-   "published": "2026-12-23T12:00Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "Uzbekistan’s Gold Price Assumption for 2027 Budget Remains $3,050 an Ounce",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0VXlFbjlpRDV6VnRSbGxxVW4zcWRRNFBKdElVVUNwNnFCMlllX2xfZ0hrTEpSaG1MbUdQdXg1eDBQT2lYV1FGQ0Y0dnlVOFEwMDBuTXR1cFZBX3duQjhncmNCUlo?oc=5",
-   "source": "The Times Of Central Asia",
-   "published": "2026-12-23T11:45Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold X2 Mining Gives Back Ground as Moss Project Investors Take Stock",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbWYzUGJ0U0N2MmF6aFREcXFpUXlqTHZjdjM0aVgxNlF1MnlXVFRWcVlWZGNQb3UwbVJvNHFjdHZlUkowZTlMQmN2aTFyMEtabUhzUm5kT2NSTy05VFQ0V0V5LW1QNGVJa29TOXhRc1pseF9EQnMzWXJHSXhMY2dqc2x0dTZpWGZtMVJnWWJ0aUlma0hVTHJsTWNsLVhycXNFVVE?oc=5",
-   "source": "kalkine.ca",
-   "published": "2026-12-23T11:42Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Cerrado Gold Shares Edge Higher as Gold Production and Development Prospects Support Investor Confidence",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSVlpUHlPWHhBcTdieDVzQklzZnd4ZFhsLUFBc3VHMGxKcVNpX2hiblJkQlFvdkQzcTg3RnVZMHZEUDJqbDJrQ0lObDE0UnVzRE54MXVrMkg0LTQzdTlja3JVZFBhdDZKS3RhdG9nbHo4anhFVVNwWC1UMEJCYzdDNF9hcWVoV3RJSnRUSWdGYlJyaEVzWUMyOFVjX2F0SnVqcmR4V1pTTGZBcV9UbmdYX2ZRemNpQ1Z3U1RpUldST010UzJRZzhmQnFUV2JBVG1B?oc=5",
-   "source": "kalkine.ca",
-   "published": "2026-12-23T11:42Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Is Southern Copper Stock Paying You Enough For The Swings?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDhOV3JGaHQ5WnQ3QmdiS0FnYzJ1MHRxbDF4TTRraVZjTy1Ncm5Mal8tVEFLZEQwRHp4TWJjMVRmQV9QSVBOczlLa3dWSDlVMkpNdGFnUEN2dzBzdG5sSFJMa1UtVUZhRThWcHlGZGgta0ltdlZON2hjeGFpZDkzNG1vV1VEanBfMWZ0dm9VRlk0TXNISkV1Uzg1dUZQV0JhMGFWdDE4eG9EaUoxcDVhZTVvLUgzUUtlQXc?oc=5",
-   "source": "Trefis",
-   "published": "2026-12-23T11:19Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Russia’s central bank purchased a record 8.8mn ounces of gold in 2018",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNjhpLUVLbmNGU1dIdjZ0bmRKbkM0TGU4blZobTZlTVg0MjJFTHV4QXFzekZucVc3TWc2RTJBRF9BUzg5dEJ6NjZYS0E5cW5mYXV3eUV0dVJZcWZ4SU1RRE1ZZHRtMXdnN1FwS2ZGdWFVWVZYSkdzZ3BsMWNodkVYLWw0Q2o0bUVnVkdvSHdIMUUtMmhtUURGX0hSV05NRERRY0huLVNUMA?oc=5",
-   "source": "IntelliNews",
-   "published": "2026-12-23T11:19Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "central banks",
-    "geopolitics"
-   ],
-   "tone": "bullish",
-   "cb_action": "buying",
-   "cb_country": "Russia"
-  },
-  {
-   "title": "Gold Rate Today in Guwahati: Will Gold Prices Rise in 2027? Check 22K, 24K and 18K Rates in Assam",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajllRTZTMk11RFZ0OXp4RHo5MWEtTlJ5a1VLR2Uxb25yZV9JeklxSHlDQjJERFRoc3BNSVJBRDFDT1dDSU9JUXA2eU5Kb3YzM21NbGZ1NWV4dFptRHF0Y2FOVDdQQl90TDFORTQ5U3h2YkEwT1VkZ2JnSm5ZbnZvQ3VrYUg?oc=5",
-   "source": "theopenpress.in",
-   "published": "2026-12-23T11:13Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "bullish"
-  },
-  {
-   "title": "Investors are hoping gold prices rebound, but some clear challenges lie ahead",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmpfYXZiYkdfMzVpUEdLYjh5ZnExRllmQWhGeTN2ZkMtbFRkSlNfTXJtMkNOczNTbDVZcjJJeXdUMXNfTVlnOFpST0YwUHFxakRSbmQ0STh2eW1HYlZxd3pBY3dhVFpRUFk3OEQ5Y3VtOGhZQl9ia2owbmZVOUIxaTdQUzM1d21VSWNhVDNR?oc=5",
-   "source": "Yahoo! Finance Canada",
-   "published": "2026-12-23T11:00Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "bullish"
-  },
-  {
-   "title": "Tech Stock Short Sellers Are Nearing Full Position Covers; Where Is Gold and the Federal Reserve Heading?",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelgzNjRnQTdwdkg2VWQyd24zYXBDQTJSdnhCR0MtaVRocjVfelBHRjJlbkdDTW9ETEh4RnU1Zi03d1lHM0I0OWZZcmhaSDFmb3dpNi02ZDhTb1lXbktPWlU1YnFZQVJRYmZfaFliSHFCTDVSb1prU1JMMXEwa0Naa3hMeU9HUjdWN3gwb2tB?oc=5",
-   "source": "深潮TechFlow",
-   "published": "2026-12-23T10:59Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold falls to near $3,600 on higher US yields ahead of US PCE inflation data",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ3ZlMFVzN1JPNlh3TnF3enhLMDhPTWlCeVBKX2lwRTlFYkEzcFl5S2ZRZU95YTBTSEJobVRGWkJXaGtnVWpzbC1qUUVMeHBBR0JnYjBRNl9yM3VoMlluSXEwR2Y0TkRtS2pnZmJmbmFmT29jaTlPb3prajhhRmRZaFVnbnU0UWJYZXJrbGRBZW51a2VaWFZDc1lOdUx3NThDcWJxZW5FQktwZU1Ma3F4OWNlblFQbElI?oc=5",
-   "source": "HK MoneyClub",
-   "published": "2026-12-23T10:21Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Silver IRA — Is Falling Silver Price a Retirement Investment Opportunity?",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iZThOeWp1ZkhzVVFUQnViYzVDS0t2dzJKQ212MmM0Znh5Y3ZPRHNTOFNQa2Nrc3dGWXl3TW5CT3U2Z21JaHdORXlxS2FGa2ZqRVFVTjd2NFJ3MzlOQnBhOUFqV3hHTk9VYkM0MHdXYUU2M0FjVGo0ODJJSQ?oc=5",
-   "source": "The Korea Daily",
-   "published": "2026-12-23T10:12Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [],
-   "tone": "bearish"
-  },
-  {
-   "title": "Mako Mining Enters Gold Purchase Agreement and Subscription for Shares with Sailfish Royalty",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORGp5Ymd6VzRoN2FQTnB2ZVFSTDZYT1NOdXhvb3NNc1NNeXlmZVVUMnEtR1RvdlRPYlpKWHBKNUFOSm1uMzR4MkRwcjduRnlGSDl5RVVBTjQ1cWlHZFpZaENUNTU1SkRBSGtxb2JUVmtsTG5sSTdWWXZQWFZVdC1tVFhnNFB3UGRGQUF2RVJLNVJvYThLRVpiX0VuZHhmbkUwbm9OWm9YOEV5ZThFNVNodXdpNA?oc=5",
-   "source": "Quantisnow",
-   "published": "2026-12-23T10:10Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Silver price outlook 2027: ETO Markets sees the metal rising more than gold, hitting $80",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOX0pGZlFDbi13Q19rQ2FIZktlZlhFQnVBSmFiUGQ5SmtBaGhiZkc5YldMLWxEblVnenUxWkEzeHYweXVYYmtVSjYxTldweFVJY1dNLUhIMkJWUzdsZHQxbTRYU0dNN1g2UDgzRVVjOUVJLVNRSmNCTEZ1Y3ZBUVRZZDBWd010MEJjZ3l4UUk0SGZPSl80LUNaN0ptQVB3WGgtcFBnQ1BzaU1vTUplelpsNGM3UEU3S2lTZl9CYTNIMmRfaDJhQllQOTkybF9EX3h1WjA0YmJwNFFfSUdkaDB3d3hpX2cyQWhGZ1JmNUtiNmgtWXg3aWlJY0NlUk10emJIWmY2QUFnQlkwbWxkYWZOYXdXZDQyZldr0gGeAkFVX3lxTE5KN3I4bDd6YmhCYS1TSDFqVkZCVlFvQ2ppTXlmYkU1Ti1uYUR3dk0zNk8wRWZXTDFDVGNjZFp3TVhGVjVaM05Oc1JQbWdQWnkxVEdDSE56b0xrM0M3MS1uekJtN1Bqa1lKaFJ2b2JicXJoUUZlXzduTnBreUxyYkQ1XzRtZ1FvNlQtSVRWYjlickpzaWc5aFdocVR4bVo3ekRIQVB0YjU1bWlVcXNqY3NGNkRfd3lwMklfY1lDWm93dTlYa29WbEROc0xLSFFDNHZFYTlKelU5S1AycWNmZGo2bURBYlNINjlKQUswTzRTU0dNNjhfNUFQbXNQSmRPQmlGRUFSREJGVU51anVobVpUbFRYMmdsT2dXYTc1Smc?oc=5",
-   "source": "CNBC TV18",
-   "published": "2026-12-23T09:40Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bullish"
-  },
-  {
-   "title": "Why U.S.-China Chip Tensions Are Weighing on Silver Prices",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEtKYlFnbkNiQUJQRDhnNjBQdDNyc012X2JZQ0JGb29lLUZGQlFCZ2wtbVh1Q0g4aVdkeFVXVHhHdjU3NTB0ZjhlWDB6N3d5ZEUyMF9McG9uUm01NTVEckpRTFVjVjdrSTRiRkhid0Q0WmFWcDV3SkhUb1BUM21hWDZuWEU4aURZUTFKUnZMNTRPXzlUeE9pc3hYb0E?oc=5",
-   "source": "www.stonex.com",
-   "published": "2026-12-23T09:28Z",
-   "metals": [
-    "silver"
-   ],
-   "topics": [
-    "geopolitics"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Price Forecast 2027: What Australian Traders Should Watch",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TM05UWGp2QmRtNXlqYmtXbFJmQU1HRWItenprUDlCcHhTbE9MNTM1T3lUcW5KYmZtMnF1Y2dSbmVvVGF5TFE0QWNoSUd2bWhSQWtMNEZGY21LeXc4bVJ0YkxEY1ZrUUJxOFF5amRUaGVCU1duX2tfNjFB?oc=5",
-   "source": "Mitrade",
-   "published": "2026-12-23T09:07Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold vs Silver vs Copper: Which Metal Could Deliver Biggest Returns in 2027?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUJ0ekxXMlJieTRSbTdvaFdkTkZCVEhVV2hxYW5IdDNvb2tsMC1iM0k2YXlCaXBPSzdyZlZ3R1BhMnVoZGxlTkktYUtucUVzUDQyVWsxU0dGQXZDUWExWHEyYkJuVmxPS2RoMjdkTXpXTWd6MVRuNTZXMjczVy1tZnFaaTRHU3kxTXBPYW5heXdVN29Tc2pic1puYy1RZHVUMmFEaGhmU0hoVEhBeEHSAbMBQVVfeXFMTjV0Tzd3S1cxNkdab1lMSlZLVmdDNjh2Z0U1VVc2dEk1Yzg2VVFuXzRmcDJvUzZEQ1F5S3d5ZXBpUGtZa0d4WktiaFI0dVFud3kzVmZ6LWdGWmp4a1BLa0RpX2ZNVWpZa2U4VXZFNFhGcE9mYnpXWmJKTjZQV1V0NUhQSnRUVjJIQTJCcDVMVk1NcFpJcGo5Tk53XzJQYU40SmxnOF91NEVlR19weTFIZTc3dnM?oc=5",
-   "source": "Dynamite News",
-   "published": "2026-12-23T08:58Z",
-   "metals": [
-    "gold",
-    "silver",
-    "copper"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold's $5,000 Case Rests on the Bond Market, Not the Central Banks",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUWtyTkNTWERqcHFfb0RzQVJZYjJJbHNBYkxJVWxSOUItRjRiMjVoMUE0X1YyYklFRUhta2l3ektlNVZkRWtQM2c2RFpwVlZOelVja3U0dk44N2dFQWQ2LTJPMFlIWVl2bkhYUXE5U05uNThYaVJhclNwc3BZNDhsUnZSM29iTk1QdS0xcG1EZ1pkckhPTkd5R0xqYjhKTUg1SnFMWnVLUEdHNDhKZFMxR3lzMGh1WGZ4REVBOXJQS1A2Qnc4RjdvMl9qMjZ3SHdHWlE?oc=5",
-   "source": "AD HOC NEWS",
-   "published": "2026-12-23T08:53Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "central banks"
-   ],
-   "tone": "neutral",
-   "cb_action": null,
-   "cb_country": null
-  },
-  {
-   "title": "Gold, silver prices today: Bullion cautious ahead of US PCE data, Fed rate hike fears",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQS16cjFQRUF6NTF5TktBdDBlZUp2NTlyMkVJb3dIWDByV29NQXBhdUVYUXIybVQ2TThxOFRNeTdxUUpjdzBWYnUtWEFWdFg2SnM1ZmtfaEktTGNRdkwzU21tNXR5a3NJME5QZG5fOU4wSEVmVUlTQkd4SGhvWFJDZXpscFJZdy12WVo1TDRJblo0UUJjclQ5YVlfU242dTRZVlVlU1FyWi1xMm1OSTUtMVFrc2pFenZIdEN0eTlRcHNXSE5sdnUwUHNGUFBtTDFxdTh1amJSTnJPQdIB4AFBVV95cUxNQjJtS0Y1eDU0cWc5SjdfX2VHcVJPRl8xMFdQU2lydzZoNnFjOE9KUGFyLUhiZUN2WmQzdGl2MFNNdHk4eHRXT2F2V1MzNTV1cTVzOVM1YjU2RWF6blBPX1RpSW1IcHRTcmdERVFuNVF6YjRJa3lmMXJnR2t2TmpPRE5kR09HeWJCMXFuaGx4cEpEWmJqWDZoY2hBQzNURFRFRVlNSkEzRUxzZGNoZDBuc09wX2hLVUVnSmR2Sm1JZ1RUNmlBOXRDQXlVcl9XVFZIdldOa3pOODdlZHN5X0hpQQ?oc=5",
-   "source": "The Financial Express",
-   "published": "2026-12-23T08:37Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "What to Expect from Gold in 2027",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
-   "source": "Morningstar",
-   "published": "2026-12-23T08:08Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "‘Dr. Copper’ is looking depressed about the global economy",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMURIaVVoY3VQdldaanZsazNOZzJhQzk0a09hWU5NQ0RmZlhaWDdtN0lVWmFOYVZteXJ1QlRjY0ZvWFA1RlZCZnVWZE9WYWFneDVBTkpFczdEM0o2RUxveHBVTF9laDFFM3c0VjNHNGpHRFh2NnlXZ19vbDNZeEl3R1ZvanJMOUUxUm5TZHphNU9DTGRGa0JRWjRrdWQ3OS1DVl9pTQ?oc=5",
-   "source": "Resilience",
-   "published": "2026-12-23T08:06Z",
-   "metals": [
-    "copper"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold Fields Stock: My New Position Ahead Of Gold's Next Bull Run (GFI)",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdUJpOFpORU12V0J1YXNTMXhNRm1vaVQ3LU9lX2VrZWszelI0MHRxMjRTOVd1cXJBel8xbkJzdWtyZUdzamJ6WjVuVEhzdlJVQWxCbVB3OGNJUWJBQVlSa1VYNU00WXVER21IYkROVlJfejhlR3FnN212YjFrOUlZTDE3eGZPUDI1S2hBS1B2a00tVm1QempuVXk2X3A4dEpMRGNVcllCV0hibTQzTUk1WVh2OE9WRjA?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-12-23T07:56Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Avino Silver & Gold Mines Ltd. (ASM) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UZV9qUG9OMGRXa3I4eXl2a0VqZndPX2Exd0V6Y0Z2RWstaTN5XzNlTUxMLTRlVVJvX0hhQ2RNRldnajBGYno2UjRqR1lrMzRJ?oc=5",
-   "source": "Yahoo Finance UK",
-   "published": "2026-12-23T07:43Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "mining"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold and Silver Price Forecast: Sellers Target Key Support Zones",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUx5ejROQkZFRW0ybkl2M0FHczFEMDlHM24ycURmOF90ZXlQNXpYTmRWMzUzSm81YWJNMHZudnZLMzAwSURCY1pid1o4c2NFSG9QNk9MNnNQRnVlVHlxU3o4Y0VRQW83ak1sRXhDQWRVWU9Sam8wWWlmTWZvOVBPYmRyTXpBcmgweW9xM1JkREVmYXR0Q0FaS283a2p1NUFRNVBUeTV6UU5hd3daYW5WWnp3MHE?oc=5",
-   "source": "FXEmpire",
-   "published": "2026-12-23T07:42Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Precious Metals Under Pressure: Gold and Silver Fall for Third Day Ahead of US Inflation Reading",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2oxUGVndml1VGFTRUk2MlN4aGZ4dy1YUHJrUmM1Q2NGVjBkQU5qZnZZLXYxcGJOSHZwSklKVlY5S1g1dE1TT3lFTUZvWTZjQktYeGNUTUp6dk03cVBKTUFzQkRRZWhGN0FUTkZ6VmJJNy1DYnBOY2YtR3BPd1lTRnpVWkhyTkF1d1A3QTNQR0xwM3hQaFBMWW1XTTBmS2dCbXZXVDhFbTZBM2FxZm5QVzNrMVdUdFNjX09NNnVDQlU3bnZQVEdF?oc=5",
-   "source": "NAI500",
-   "published": "2026-12-23T07:38Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWWdqNVk2U0xiTDQtdGk2WDYxdm1BMmlyaDdhbzRjam9Ucl9fWG45Q2ExV3g1ZjFHTlV1bHo5WFZ0VUNoaWtGSTFZQ1Z3X2RwNVctOUdmVG9vSi1CdDJJeGc3ZHA2TGVLMFpOVC0yXy12bUVWWDdqRVZDYlBOblBCNE12X0tpZ3VLYjE3QmRoU2hjQTVyV0Yxd1pNLVNXME91cGlnNTl1elhLOWZlbllXWF9vOVhKN2Q0YXY1bnN1X2ZnVlFlUE5za2VTb2d1Qy1tQi05MnBwT21CRHRrYTJuN1pBakl0QlhTUEFkYVROc1VDLWs?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-23T07:21Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "Fed and rates"
-   ],
-   "tone": "neutral"
-  },
-  {
-   "title": "Harmony Gold Mining Company Limited Stock 12‑Month Price Target Cut to $21.29, Implies 48% Upside",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNC1yMGo4Nmk0aEczeEZjN2htcGRvT25id3BBOHZldUtVMHRPUU9wcTQyZi1udUJ3VFdJSUNxZEVNUGd6SW9GemtHeFE5N29qS1k5QTFLdGRvV1FtSGd1SzdyZDZfLUF1WkhObjRVU05zZ09ud1BJVzNfNGZxdmJpN05BT3lSZW9YZjZhU2FDajVLaDM4TWFQTE1lYW9HQlg3Yk9YZ1R4QUJ3ajEzakQ2NW1nTURGN1loYlFVZXNhdWdORlZmbF9yeVR6WlVyOEwtcHV6M0oxeGkyV3dzcmNwaFpiZHdHY2t3d3hEMg?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-23T07:20Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining",
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Harmony Gold Mining Co. Ltd. Stock 12‑Month Price Target Cut to ZAC 36,195, Implies 41% Upside",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQlZ2WWthcXJrVGtqdUpqR2EyRzRGc3p3NTluVmFSWjRQc2tLOGxuakYzdlpEVVhNTHNkenhMZVFBSjRxZnNrTUpMczB3MnRjMlZZd1hnQzNsRDZHUGN0UXRsX2dQNmVLbXdWc3dPT1ZpOXZsVm5EY2E5VmliWEp3OTBPLWx5ckc5cGlVZWI5eERVeE9mVUpPMHNDZG9qRmpXTDNhNEFTcDRxRkE3MmJqbTNyRDN3VEhSZ3VMZE9oOWpPbmg4OWd1dkU4V0k5Nkxpb1J4X05jRXBOTW1TbVYxTG1aTjNUZzg?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-23T07:20Z",
-   "metals": [
-    "gold"
-   ],
-   "topics": [
-    "mining",
-    "bank research"
-   ],
-   "tone": "bearish"
-  },
-  {
-   "title": "Gold price may hit $5,000, copper $15,000: What brokerages expect from commodities in 2027",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSV9DWlJMZVcxZnN5Sk1EemdMYks1QUFocUZ1aTVDZV81MEo5UV80WDcyM3NhOVI2X0ZtZ1paZ0NlX3NfcFJuN2JTSVRtWHQ5dmM1TU5kRkVOWU55T0pDbmplRU1oVEFHSnlnd1N0RjRzc1BGeHdlMUFjN3NGME9tUWVZYjJhVVBSdXMzM01iOVhnSzFtcmxUNlhBQVNQbVNRYUlMd0hvcC1hZ2V6WHoyWGMxUDl3SmRBMlZUWXNPRmZyOHVDTk1INzktNDRIamxUMHVB0gHYAUFVX3lxTE42dUlDV2JPSm4wRkhyWk9nRkthOTVqcF9ORkt3dFlyeU5uS19VUkRJLThqMVh1MVpIaThUam9Yekl5ZV9RdTctOVVWYy1tVWtzU2tpNmcwNnd0ZlJSVWY4WFVWbzlDWHhDYjVQclhEaFYtNktXTmh4eTJzUU9FUEJJY1NLTmpRZ0NQa3ZXT2REXzdvdlFKWExtVm1zeXJmUlUtY0ZiTEQySWhFWk9KeWVDVHhJdXI1V25LdXk1UUQ4Ukd3d3Z6a21pbHhTOG5hcXhDeGVzY3gzNg?oc=5",
-   "source": "CNBC TV18",
-   "published": "2026-12-23T07:18Z",
-   "metals": [
-    "gold",
-    "copper"
-   ],
-   "topics": [],
-   "tone": "neutral"
-  },
-  {
-   "title": "Gold (XAUUSD) & Silver Price Forecast: 83% Hike Odds Loom, Can Gold Hold $3,568.22?",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORjdTdG1XRFVsQXdvRFZDTTVPcmRYOE5TODhvZ2JSMlRZcWlmSUFZMVgxYzIyd1pHR1ZyVWlZX3ZfZnFQWGxDR0tGSlpRWjU3MXdCQ2dmM2MyYmtHYWxvNnVSZ2o3WFRvNG5GcnFleGpUWkhRYkQxeHloX0pyWi1NVnF4SmJBRTE2Q3IyYzVSODZVMWtmaGRrZ0VtaUdmTzNrQlgwYVc5R2pjNjItUXliQm9SeXl0YS1EemphYUtjT1kxUQ?oc=5",
-   "source": "FXEmpire",
-   "published": "2026-12-23T07:05Z",
-   "metals": [
-    "gold",
-    "silver"
-   ],
-   "topics": [
-    "bank research"
-   ],
    "tone": "neutral"
   }
  ],
