@@ -1,42 +1,42 @@
 [
  {
   "asset": "Gold",
-  "price": 3652,
+  "price": 3604,
   "unit": "$/oz",
-  "change_1m_pct": 2.5,
+  "change_1m_pct": -1.0,
   "record": 5590.0,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "source": "Yahoo Finance (futures)",
-  "fetched_at": "2026-12-27T12:23:59Z"
+  "fetched_at": "2026-12-28T15:11:08Z"
  },
  {
   "asset": "Silver",
-  "price": 42.81,
+  "price": 42.01,
   "unit": "$/oz",
-  "change_1m_pct": 5.0,
+  "change_1m_pct": -2.7,
   "record": 115.08,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "source": "Yahoo Finance (futures)",
-  "fetched_at": "2026-12-27T12:23:59Z"
+  "fetched_at": "2026-12-28T15:11:08Z"
  },
  {
   "asset": "Copper",
-  "price": 5.51,
+  "price": 5.45,
   "unit": "$/lb",
-  "change_1m_pct": 2.8,
+  "change_1m_pct": -1.2,
   "record": 6.85,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "source": "Yahoo Finance (futures)",
-  "fetched_at": "2026-12-27T12:23:59Z"
+  "fetched_at": "2026-12-28T15:11:08Z"
  },
  {
   "asset": "Gold miners",
-  "price": 77.72,
+  "price": 76.22,
   "unit": "GDX $",
-  "change_1m_pct": 8.9,
+  "change_1m_pct": -3.7,
   "record": 115.84,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "source": "Yahoo Finance",
-  "fetched_at": "2026-12-27T12:23:59Z"
+  "fetched_at": "2026-12-28T15:11:08Z"
  }
 ]
